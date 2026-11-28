@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-11-28T12:06:32.649Z",
+  "lastSync": "2026-11-28T18:05:16.587Z",
   "organizationId": null,
   "upcoming": [
     {
@@ -60,32 +60,34 @@
       "source": "eventbrite"
     },
     {
-      "id": "2005564299809",
+      "id": "6b0ac9f85a63e7a952458488",
       "name": "Holistic Marketplace & Chinese Tea Ceremony",
-      "description": "A guided Chinese tea ceremony and a little holistic market, on a Sunday afternoon in Little Venice.",
-      "url": "https://www.eventbrite.co.uk/e/holistic-marketplace-chinese-tea-ceremony-tickets-2005564299809",
+      "description": "A guided Chinese tea ceremony and a little holistic market, on a Sunday afternoon in Little Venice. Tea, crystals, good food and good people. That's...",
+      "url": "https://dandelion.events/e/g5lfk",
       "startLocal": "2027-05-30T15:00:00",
       "endLocal": "2027-05-30T19:00:00",
       "venueName": "The Amadeus",
       "city": "London",
-      "imageUrl": "photos/events/2005564299809.jpg",
-      "image_src": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198824273%2F216441982947%2F1%2Foriginal.20261128-115549?auto=format%2Ccompress&q=75&sharp=10&s=3fbae3d3295cc69202808a40f85506da",
+      "imageUrl": "photos/events/6b0ac9f85a63e7a952458488.jpg",
+      "image_src": "https://r2.dandelion.events/2026/11/28/12/32/59/ca017397-ffec-4ad3-aa73-10fce448985e/fc3df762-ca0c-4177-9d54-2974764b5101.jpeg",
       "status": "live",
-      "source": "eventbrite"
+      "source": "both",
+      "eventbriteUrl": "https://www.eventbrite.co.uk/e/holistic-marketplace-chinese-tea-ceremony-tickets-2005564299809"
     },
     {
-      "id": "2005564305827",
-      "name": "Christian Dimarco concert (sound journey)",
-      "description": "Lie back in a beautiful chapel in Little Venice and let live didgeridoo, flutes and singing bowls carry you into deep rest.",
-      "url": "https://www.eventbrite.co.uk/e/christian-dimarco-concert-sound-journey-tickets-2005564305827",
+      "id": "6b0aca635a63e7a9524585d1",
+      "name": "Into Stillness: Christian Dimarco Concert (Sound Journey)",
+      "description": "Lie back in a beautiful chapel in Little Venice and let live didgeridoo, flutes and singing bowls carry you into deep rest. In 2026 Christian played...",
+      "url": "https://www.designmynight.com/london/whats-on/sound-bath/into-stillness-a-sound-journey-with-christian-dimarco?t=tickets",
       "startLocal": "2027-05-30T16:00:00",
       "endLocal": "2027-05-30T18:00:00",
       "venueName": "The Amadeus",
       "city": "London",
-      "imageUrl": "photos/events/2005564305827.jpg",
-      "image_src": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198824325%2F216441982947%2F1%2Foriginal.20261128-115917?auto=format%2Ccompress&q=75&sharp=10&s=710c9188cf479ee7685d3093d8c9dee2",
+      "imageUrl": "photos/events/6b0aca635a63e7a9524585d1.jpg",
+      "image_src": "https://r2.dandelion.events/2026/11/28/12/34/45/14f15ab6-bf4a-47cd-9348-0dded5beb102/14fe28d4-7636-45f4-98d1-40ee9a109300.jpeg",
       "status": "live",
-      "source": "eventbrite"
+      "source": "both",
+      "eventbriteUrl": "https://www.eventbrite.co.uk/e/christian-dimarco-concert-sound-journey-tickets-2005564305827"
     }
   ],
   "past": [
