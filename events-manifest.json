@@ -1,21 +1,7 @@
 {
-  "lastSync": "2026-11-29T00:14:14.596Z",
+  "lastSync": "2026-11-29T06:07:50.257Z",
   "organizationId": null,
   "upcoming": [
-    {
-      "id": "2003474983608",
-      "name": "Paws & Sound: Dog-Friendly Sound Healing Experience",
-      "description": "Some evenings you just need to slow down, breathe out and be around good people. And good dogs.",
-      "url": "https://www.designmynight.com/london/whats-on/sound-bath/paws-sound-dog-friendly-sound-healing-experience?t=tickets",
-      "startLocal": "2026-11-28T19:00:00",
-      "endLocal": "2026-11-28T21:00:00",
-      "venueName": "St Philip's Church, Earls Court Road",
-      "city": "London",
-      "imageUrl": "photos/events/2003474983608.jpg",
-      "image_src": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196994269%2F216441982947%2F1%2Foriginal.20261031-181557?auto=format%2Ccompress&q=75&sharp=10&s=b36e40baed65a1bb946d5496ac348b0d",
-      "status": "started",
-      "source": "eventbrite"
-    },
     {
       "id": "2004727642344",
       "name": "Dog Friendly Sound Healing Session",
@@ -104,6 +90,18 @@
     }
   ],
   "past": [
+    {
+      "id": "2003474983608",
+      "name": "Paws & Sound: Dog-Friendly Sound Healing Experience",
+      "description": "Some evenings you just need to slow down, breathe out and be around good people. And good dogs.",
+      "url": "https://www.eventbrite.co.uk/e/paws-sound-dog-friendly-sound-healing-experience-tickets-2003474983608",
+      "startLocal": "2026-11-28T19:00:00",
+      "endLocal": "2026-11-28T21:00:00",
+      "venueName": "St Philip's Church, Earls Court Road",
+      "city": "London",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196994269%2F216441982947%2F1%2Foriginal.20261031-181557?auto=format%2Ccompress&q=75&sharp=10&s=b36e40baed65a1bb946d5496ac348b0d",
+      "status": "completed"
+    },
     {
       "id": "2003954532953",
       "name": "SOLD OUT: Trust the Signal: Free Talk with Aude Firmin",
@@ -234,18 +232,6 @@
       "venueName": "Social Yoga Fish Island",
       "city": "London",
       "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1112994503%2F216441982947%2F1%2Foriginal.20250903-142807?auto=format%2Ccompress&q=75&sharp=10&s=bb84a07046e525380ab1ed426a059d91",
-      "status": "completed"
-    },
-    {
-      "id": "2004186172794",
-      "name": "Dog Friendly Sound Healing Session",
-      "description": "Dogs welcome, no dog needed. Children welcome. Gongs and singing bowls. Booking 10:30am to 12:30pm; sound session 11am to 12pm.",
-      "url": "https://www.eventbrite.co.uk/e/dog-friendly-sound-healing-session-tickets-2004186172794",
-      "startLocal": "2026-11-11T10:30:00",
-      "endLocal": "2026-11-11T12:30:00",
-      "venueName": "Social Yoga Fish Island",
-      "city": "London",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197573971%2F216441982947%2F1%2Foriginal.20261109-085110?auto=format%2Ccompress&q=75&sharp=10&s=716cb0b8c5af327e25a6577016424d50",
       "status": "completed"
     }
   ]
