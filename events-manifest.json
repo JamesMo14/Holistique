@@ -1,21 +1,7 @@
 {
-  "lastSync": "2026-11-30T00:14:29.671Z",
+  "lastSync": "2026-11-30T18:06:16.590Z",
   "organizationId": null,
   "upcoming": [
-    {
-      "id": "2004727642344",
-      "name": "Dog Friendly Sound Healing Session",
-      "description": "Dogs welcome, no dog needed. Children welcome. Gongs and singing bowls. Sound session 11am to 12 noon.",
-      "url": "https://www.eventbrite.co.uk/e/dog-friendly-sound-healing-session-tickets-2004727642344",
-      "startLocal": "2026-11-30T11:00:00",
-      "endLocal": "2026-11-30T12:00:00",
-      "venueName": "Social Yoga Fish Island",
-      "city": "London",
-      "imageUrl": "photos/events/2004727642344.jpg",
-      "image_src": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197573971%2F216441982947%2F1%2Foriginal.20261109-085110?auto=format%2Ccompress&q=75&sharp=10&s=716cb0b8c5af327e25a6577016424d50",
-      "status": "live",
-      "source": "eventbrite"
-    },
     {
       "id": "2004727665413",
       "name": "Dog Friendly Sound Healing Session",
@@ -90,6 +76,18 @@
     }
   ],
   "past": [
+    {
+      "id": "2004727642344",
+      "name": "Dog Friendly Sound Healing Session",
+      "description": "Dogs welcome, no dog needed. Children welcome. Gongs and singing bowls. Sound session 11am to 12 noon.",
+      "url": "https://www.eventbrite.co.uk/e/dog-friendly-sound-healing-session-tickets-2004727642344",
+      "startLocal": "2026-11-30T11:00:00",
+      "endLocal": "2026-11-30T12:00:00",
+      "venueName": "Social Yoga Fish Island",
+      "city": "London",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197573971%2F216441982947%2F1%2Foriginal.20261109-085110?auto=format%2Ccompress&q=75&sharp=10&s=716cb0b8c5af327e25a6577016424d50",
+      "status": "completed"
+    },
     {
       "id": "2003474983608",
       "name": "Paws & Sound: Dog-Friendly Sound Healing Experience",
@@ -220,18 +218,6 @@
       "venueName": "Social Yoga Fish Island",
       "city": "London",
       "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197573971%2F216441982947%2F1%2Foriginal.20261109-085110?auto=format%2Ccompress&q=75&sharp=10&s=716cb0b8c5af327e25a6577016424d50",
-      "status": "completed"
-    },
-    {
-      "id": "2004185873900",
-      "name": "Chinese Tea Ceremony Workshop",
-      "description": "Get ready to sip your way through the art of Chinese tea ceremonies in this interactive workshop!",
-      "url": "https://www.eventbrite.co.uk/e/chinese-tea-ceremony-workshop-tickets-2004185873900",
-      "startLocal": "2026-11-14T14:30:00",
-      "endLocal": "2026-11-14T17:30:00",
-      "venueName": "Social Yoga Fish Island",
-      "city": "London",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1112994503%2F216441982947%2F1%2Foriginal.20250903-142807?auto=format%2Ccompress&q=75&sharp=10&s=bb84a07046e525380ab1ed426a059d91",
       "status": "completed"
     }
   ]
