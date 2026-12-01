@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listening to Yourself in a Busy City: Small Ways to Come Home This Winter — Holistique UK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { font-size: 16px; -webkit-font-smoothing: antialiased; }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 300; font-size: 18px; background: #FFFFFF; color: #111827; line-height: 1.8; overflow-x: hidden; opacity: 0; transition: opacity 0.6s ease; }
+        body.loaded { opacity: 1; }
+        a { text-decoration: none; color: inherit; } img { display: block; max-width: 100%; }
+        .site-header { position: sticky; top: 0; z-index: 100; height: 80px; background: #FFFFFF; border-bottom: 1px solid #E5E7EB; display: flex; align-items: center; }
+        .header-inner { display: flex; align-items: center; justify-content: space-between; width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+        .header-logo a { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 14px; text-transform: uppercase; letter-spacing: 0.2em; color: #111827; transition: opacity 200ms; }
+        .header-logo a:hover { opacity: 0.7; }
+        .header-nav { display: flex; align-items: center; gap: 32px; }
+        .header-nav a { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; color: #9CA3AF; transition: color 200ms; }
+        .header-nav a:hover { color: #111827; }
+        .article-hero { width: 100%; max-height: 560px; overflow: hidden; }
+        .article-hero img { width: 100%; height: 560px; object-fit: cover; }
+        .article-container { max-width: 720px; margin: 0 auto; padding: 48px 32px 80px; }
+        .article-category { display: inline-block; background: #F3F4F6; padding: 4px 12px; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #111827; }
+        .article-title { font-family: 'Marcellus', Georgia, serif; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin-top: 16px; color: #111827; }
+        .article-subtitle { font-weight: 300; font-size: 1.25rem; color: #6B7280; margin-top: 16px; line-height: 1.5; padding-left: 16px; border-left: 2px solid #E5E7EB; }
+        .article-meta { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9CA3AF; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 24px; padding-bottom: 32px; border-bottom: 1px solid #E5E7EB; }
+        .article-body { margin-top: 40px; }
+        .article-body p { margin-bottom: 24px; font-size: 18px; line-height: 1.8; color: #374151; }
+        .article-body p strong { font-weight: 600; color: #111827; }
+        .article-body p em { font-style: italic; color: #6B7280; }
+        .article-body h2 { font-family: 'Marcellus', Georgia, serif; font-size: 1.75rem; margin: 48px 0 24px; color: #111827; line-height: 1.2; }
+        .article-body ul { margin: 0 0 24px 0; padding-left: 0; list-style: none; }
+        .article-body ul li { padding: 8px 0 8px 24px; position: relative; font-size: 18px; line-height: 1.8; color: #374151; }
+        .article-body ul li::before { content: ''; position: absolute; left: 0; top: 18px; width: 6px; height: 6px; background: #111827; border-radius: 50%; }
+        .article-body blockquote { margin: 32px 0; padding: 24px 32px; border-left: 3px solid #111827; background: #F9FAFB; font-style: italic; color: #374151; }
+        .article-body .separator { text-align: center; margin: 48px 0; color: #D1D5DB; font-size: 1.5rem; letter-spacing: 0.5em; }
+        .article-body a { color: #111827; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+        .article-body a:hover { color: #6B7280; }
+        .author-bio { margin-top: 64px; padding-top: 32px; border-top: 1px solid #E5E7EB; font-size: 15px; color: #6B7280; line-height: 1.7; }
+        .back-link { display: inline-block; margin-top: 48px; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 13px; text-transform: uppercase; letter-spacing: 0.1em; color: #9CA3AF; transition: color 200ms; }
+        .back-link:hover { color: #111827; }
+        .back-link::before { content: '\2190\00a0\00a0'; }
+        .article-newsletter { margin-top: 48px; padding: 32px; border: 2px solid #111827; text-align: center; }
+        .article-newsletter__heading { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 15px; color: #111827; margin-bottom: 4px; }
+        .article-newsletter__sub { font-size: 14px; color: #6B7280; margin-bottom: 16px; }
+        .article-newsletter__row { display: flex; gap: 8px; justify-content: center; }
+        .article-newsletter__row .newsletter-input { flex: 1; border: 1px solid #E5E7EB; background: #F9FAFB; padding: 12px; font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 300; color: #111827; }
+        .article-newsletter__row .newsletter-input::placeholder { color: #9CA3AF; }
+        .article-newsletter__row .newsletter-btn { background: #111827; color: #FFFFFF; text-transform: uppercase; letter-spacing: 0.1em; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 12px; padding: 12px 24px; border: none; cursor: pointer; transition: background 200ms; white-space: nowrap; }
+        .article-newsletter__row .newsletter-btn:hover { background: #000000; }
+        .article-newsletter__row a.newsletter-btn { text-align: center; }
+        .article-newsletter__row .newsletter-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+        .newsletter-message { margin-top: 8px; font-size: 13px; text-align: center; }
+        .newsletter-message.success { color: #059669; }
+        .newsletter-message.error { color: #DC2626; }
+        @media (max-width: 480px) { .article-newsletter__row { flex-direction: column; } }
+        .site-footer { background: #F9FAFB; border-top: 1px solid #E5E7EB; padding: 32px 0; }
+        .footer-inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 28px; max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+        .footer-legal { flex: 1; min-width: 0; }
+        .footer-legal p { font-family: 'Inter', sans-serif; font-size: 13px; line-height: 1.65; color: #6B7280; text-transform: none; letter-spacing: 0; margin: 0 0 8px; }
+        .footer-legal a { color: #226663; text-decoration: underline; text-underline-offset: 2px; }
+        .footer-disclaimer { font-size: 12px; color: #9CA3AF; }
+        .wellbeing-note { font-size: 13px; line-height: 1.6; color: #6B7280; background: #F9FAFB; border: 1px solid #E5E7EB; padding: 12px 14px; margin: 0 0 28px; }
+        .footer-copy { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9CA3AF; text-transform: uppercase; letter-spacing: 0.1em; }
+        .footer-social { display: flex; gap: 20px; }
+        .footer-social a { display: flex; align-items: center; color: #9CA3AF; transition: color 200ms; }
+        .footer-social a:hover { color: #111827; }
+        .footer-social svg { width: 20px; height: 20px; }
+        @media (max-width: 768px) { .header-inner { padding: 0 20px; } .article-container { padding: 32px 20px 64px; } .article-hero img { height: 320px; } .footer-inner { padding: 0 20px; } }
+        @media (max-width: 480px) { .header-inner { padding: 0 16px; } .header-nav { gap: 20px; } .article-container { padding: 24px 16px 48px; } .article-hero img { height: 240px; } .footer-inner { flex-direction: column; gap: 16px; padding: 0 16px; } }
+    </style>
+</head>
+<body>
+    <header class="site-header"><div class="header-inner"><div class="header-logo"><a href="index.html">HOLISTIQUE</a></div><nav class="header-nav"><a href="index.html">Home</a><a href="blog.html">Journal</a><a href="about.html">About</a></nav></div></header>
+
+    <div class="article-hero">
+        <img src="https://cdn-images-1.medium.com/max/1000/1*3Cls2Xg4LE0o1J8_uFysZQ.jpeg" alt="Listening to Yourself in a Busy City: Small Ways to Come Home This Winter">
+    </div>
+
+    <article class="article-container">
+        <span class="article-category">Mindfulness</span>
+        <h1 class="article-title">Listening to Yourself in a Busy City: Small Ways to Come Home This Winter</h1>
+        <p class="article-subtitle">How to tell a real instinct from plain worry, why community helps, and a few gentle things happening in London before the year ends.</p>
+        <p class="article-meta">By Yvonne &middot; Nov 24, 2026 &middot; 4 Min Read</p>
+
+        <p class="wellbeing-note">This journal piece is personal writing. It is not medical advice, and it does not promise to treat, cure or relieve any health condition.</p>
+
+        <div class="article-body">
+            <p><em>How to tell a real instinct from plain worry, why community helps, and a few gentle things happening in London before the year ends.</em></p><p><em>A Holistique community dinner. Photo: Holistique UK</em></p><p>By late November, most of us are running on fumes. Work deadlines, the run-up to Christmas, dark evenings. It’s easy to stop hearing yourself at all.</p><p>Coming back to yourself doesn’t have to mean a big retreat. It’s often something smaller: a quiet hour, a good conversation, or noticing the little “no” in your body before you say yes to something.</p><h2>Notice the small hesitation</h2><p>Some decisions don’t get easier with more information or more advice. They just go round in circles. Often there’s a quiet feeling underneath that you’ve been ignoring.</p><p>A simple practice: before you decide something, take three slow breaths and ask, “How does my body feel about this?” Tight and heavy is information. So is light and open. You don’t have to act on it straight away. Just notice it.</p><p>If you’d like to explore this properly, intuitive business coach and psychic medium Aude Firmin is giving a free talk, <strong>Trust the Signal</strong>, tomorrow, Wed 25 Nov, 7pm to 8:30pm, at The College of Psychic Studies in South Kensington. It’s about telling intuition apart from anxiety, and treating a hesitation you can’t explain as useful information rather than weakness. There’s a Q&amp;A and a book signing.</p><p>You need to book twice: once with us on <a href="https://dandelion.events/e/g7am4">Dandelion</a>, and once for your free place on <a href="https://www.collegeofpsychicstudies.co.uk/talks/psychic-training/trust-the-signal/?id=6810">the College’s website</a>. The College manages entry, so without that second booking you won’t be let in.</p><h2>Let other people hold you up</h2><p>London can be lonely, even when it’s busy. When I started Holistique, I was starting from scratch in London and looking for my people too. Sometimes the most restful evening is a table of kind faces and good food.</p><p>So if you’ve been feeling a bit alone, come along to something, on your own if you like. Our next one is <strong>Paws &amp; Sound</strong> on Saturday 28 November, 7pm to 9pm, at St Philip’s Church on Earls Court Road. It starts with a relaxed group dog walk, then a sound journey with crystal singing bowls, then time to chat while the dogs play. You don’t need a dog to come. If you love dogs, you belong here too. <a href="https://dandelion.events/e/z7bun">Tickets</a></p><img src="https://cdn-images-1.medium.com/max/1000/1*FcnHXFUzbY4XqK9Uq7rB5Q.jpeg" alt=""><p><em>A Holistique community picnic in the park. Photo: Holistique UK</em></p><h2>A quiet hour, one to one</h2><p>Sometimes what you need isn’t a group. It’s an hour where someone else takes care of you.</p><p>I offer traditional acupuncture and fire cupping for relaxation. I trained in Traditional Chinese Medicine and Five Elements acupuncture and I’m a registered member of the Acupuncture Society UK. I treat through house visits and in my canal-side flat in East London. It isn’t a medical treatment and doesn’t replace your GP, but people book when they want a quiet hour and a traditional practice.</p><p>You can find out more and book at <a href="https://holistiqueuk.com/acupuncture">holistiqueuk.com/acupuncture</a>.</p><img src="https://cdn-images-1.medium.com/max/750/1*QLykm0wYE0rsC0IjSWj01A.jpeg" alt=""><p><em>Yvonne giving an acupuncture session. Photo: Holistique UK</em></p><h2>Keep one thread going at home</h2><p>You don’t need a whole new lifestyle for winter. Pick one small habit and keep it: a glass of water before your phone, a lamp instead of the big light, a slow cup of tea. The tools I use at home are on my <a href="https://holistiqueuk.com/wellness-tools">wellness tools page</a>, with discount codes where I have them. Some are affiliate links, so I may earn a small commission at no extra cost to you.</p><h2>Stay in touch</h2><p>Everything we’re running is at <a href="https://holistiqueuk.com/">holistiqueuk.com</a>, and new events go up at <a href="https://holistiqueuk.com/events">holistiqueuk.com/events</a>. You can also follow along on Instagram at <a href="https://www.instagram.com/holistique.uk/">@holistique.uk</a>, and my personal account is <a href="https://www.instagram.com/vonny.holistique/">@vonny.holistique</a>.</p><p>Look after yourself this week. Listen for the small signals. And if you need some company, come and find us.</p><img src="https://medium.com/_/stat?event=post.clientViewed&referrerSource=full_rss&postId=f755d1db8825" width="1" height="1" alt="">
+        </div>
+
+        <div class="author-bio">
+            <p>Yvonne is a former model turned acupuncturist and sound healer. Today she organises holistic events and retreats for her community of conscious souls in London. You can find her on Instagram: <a href="https://instagram.com/yvonne.holistique/" target="_blank">@yvonne.holistique</a></p>
+        </div>
+
+        <div class="article-newsletter">
+            <p class="article-newsletter__heading">Enjoyed this article?</p>
+            <p class="article-newsletter__sub">Get new posts from Yvonne delivered to your inbox.</p>
+            <div class="article-newsletter__row">
+                <a href="newsletter.html" class="newsletter-btn">Subscribe</a>
+            </div>
+        </div>
+
+        <a href="blog-post.html" class="back-link">Back to Journal</a>
+    </article>
+
+    <footer class="site-footer"><div class="footer-inner"><div class="footer-legal"><p>Holistique UK is a trading name of WellGlow Ltd. Registered in England and Wales, company number 16173232. Registered office: 3rd Floor, 86-90 Paul Street, London EC2A 4NE.</p><p><a href="mailto:hello@holistiqueuk.com">hello@holistiqueuk.com</a> · <a href="https://www.instagram.com/holistique.uk" target="_blank" rel="noopener">Instagram</a> · <a href="refund-policy.html">Refund and cancellation policy</a> · <a href="terms.html">Terms and conditions</a> · <a href="privacy.html">Privacy policy</a></p><p class="footer-disclaimer">Acupuncture and sound sessions are traditional wellbeing practices for relaxation. They do not diagnose, treat or cure any medical condition, and they are not a substitute for advice from your GP or another qualified healthcare professional.</p><p>&copy; 2026 Holistique UK</p></div><div class="footer-social"><a href="about.html">Meet Yvonne</a><a href="https://www.instagram.com/holistique.uk" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="5"></circle><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"></circle></svg></a><a href="https://medium.com/@yvonne.holistique" target="_blank" rel="noopener" aria-label="Medium"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg></a></div></div></footer>
+
+    <script>
+    window.addEventListener('DOMContentLoaded', function() {
+        document.body.classList.add('loaded');
+    });
+    </script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Quieter Morning in 12 Minutes: Water, Teeth and a Little Daylight — Holistique UK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { font-size: 16px; -webkit-font-smoothing: antialiased; }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 300; font-size: 18px; background: #FFFFFF; color: #111827; line-height: 1.8; overflow-x: hidden; opacity: 0; transition: opacity 0.6s ease; }
+        body.loaded { opacity: 1; }
+        a { text-decoration: none; color: inherit; } img { display: block; max-width: 100%; }
+        .site-header { position: sticky; top: 0; z-index: 100; height: 80px; background: #FFFFFF; border-bottom: 1px solid #E5E7EB; display: flex; align-items: center; }
+        .header-inner { display: flex; align-items: center; justify-content: space-between; width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+        .header-logo a { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 14px; text-transform: uppercase; letter-spacing: 0.2em; color: #111827; transition: opacity 200ms; }
+        .header-logo a:hover { opacity: 0.7; }
+        .header-nav { display: flex; align-items: center; gap: 32px; }
+        .header-nav a { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; color: #9CA3AF; transition: color 200ms; }
+        .header-nav a:hover { color: #111827; }
+        .article-hero { width: 100%; max-height: 560px; overflow: hidden; }
+        .article-hero img { width: 100%; height: 560px; object-fit: cover; }
+        .article-container { max-width: 720px; margin: 0 auto; padding: 48px 32px 80px; }
+        .article-category { display: inline-block; background: #F3F4F6; padding: 4px 12px; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #111827; }
+        .article-title { font-family: 'Marcellus', Georgia, serif; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin-top: 16px; color: #111827; }
+        .article-subtitle { font-weight: 300; font-size: 1.25rem; color: #6B7280; margin-top: 16px; line-height: 1.5; padding-left: 16px; border-left: 2px solid #E5E7EB; }
+        .article-meta { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9CA3AF; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 24px; padding-bottom: 32px; border-bottom: 1px solid #E5E7EB; }
+        .article-body { margin-top: 40px; }
+        .article-body p { margin-bottom: 24px; font-size: 18px; line-height: 1.8; color: #374151; }
+        .article-body p strong { font-weight: 600; color: #111827; }
+        .article-body p em { font-style: italic; color: #6B7280; }
+        .article-body h2 { font-family: 'Marcellus', Georgia, serif; font-size: 1.75rem; margin: 48px 0 24px; color: #111827; line-height: 1.2; }
+        .article-body ul { margin: 0 0 24px 0; padding-left: 0; list-style: none; }
+        .article-body ul li { padding: 8px 0 8px 24px; position: relative; font-size: 18px; line-height: 1.8; color: #374151; }
+        .article-body ul li::before { content: ''; position: absolute; left: 0; top: 18px; width: 6px; height: 6px; background: #111827; border-radius: 50%; }
+        .article-body blockquote { margin: 32px 0; padding: 24px 32px; border-left: 3px solid #111827; background: #F9FAFB; font-style: italic; color: #374151; }
+        .article-body .separator { text-align: center; margin: 48px 0; color: #D1D5DB; font-size: 1.5rem; letter-spacing: 0.5em; }
+        .article-body a { color: #111827; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+        .article-body a:hover { color: #6B7280; }
+        .author-bio { margin-top: 64px; padding-top: 32px; border-top: 1px solid #E5E7EB; font-size: 15px; color: #6B7280; line-height: 1.7; }
+        .back-link { display: inline-block; margin-top: 48px; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 13px; text-transform: uppercase; letter-spacing: 0.1em; color: #9CA3AF; transition: color 200ms; }
+        .back-link:hover { color: #111827; }
+        .back-link::before { content: '\2190\00a0\00a0'; }
+        .article-newsletter { margin-top: 48px; padding: 32px; border: 2px solid #111827; text-align: center; }
+        .article-newsletter__heading { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 15px; color: #111827; margin-bottom: 4px; }
+        .article-newsletter__sub { font-size: 14px; color: #6B7280; margin-bottom: 16px; }
+        .article-newsletter__row { display: flex; gap: 8px; justify-content: center; }
+        .article-newsletter__row .newsletter-input { flex: 1; border: 1px solid #E5E7EB; background: #F9FAFB; padding: 12px; font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 300; color: #111827; }
+        .article-newsletter__row .newsletter-input::placeholder { color: #9CA3AF; }
+        .article-newsletter__row .newsletter-btn { background: #111827; color: #FFFFFF; text-transform: uppercase; letter-spacing: 0.1em; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 12px; padding: 12px 24px; border: none; cursor: pointer; transition: background 200ms; white-space: nowrap; }
+        .article-newsletter__row .newsletter-btn:hover { background: #000000; }
+        .article-newsletter__row a.newsletter-btn { text-align: center; }
+        .article-newsletter__row .newsletter-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+        .newsletter-message { margin-top: 8px; font-size: 13px; text-align: center; }
+        .newsletter-message.success { color: #059669; }
+        .newsletter-message.error { color: #DC2626; }
+        @media (max-width: 480px) { .article-newsletter__row { flex-direction: column; } }
+        .site-footer { background: #F9FAFB; border-top: 1px solid #E5E7EB; padding: 32px 0; }
+        .footer-inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 28px; max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+        .footer-legal { flex: 1; min-width: 0; }
+        .footer-legal p { font-family: 'Inter', sans-serif; font-size: 13px; line-height: 1.65; color: #6B7280; text-transform: none; letter-spacing: 0; margin: 0 0 8px; }
+        .footer-legal a { color: #226663; text-decoration: underline; text-underline-offset: 2px; }
+        .footer-disclaimer { font-size: 12px; color: #9CA3AF; }
+        .wellbeing-note { font-size: 13px; line-height: 1.6; color: #6B7280; background: #F9FAFB; border: 1px solid #E5E7EB; padding: 12px 14px; margin: 0 0 28px; }
+        .footer-copy { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9CA3AF; text-transform: uppercase; letter-spacing: 0.1em; }
+        .footer-social { display: flex; gap: 20px; }
+        .footer-social a { display: flex; align-items: center; color: #9CA3AF; transition: color 200ms; }
+        .footer-social a:hover { color: #111827; }
+        .footer-social svg { width: 20px; height: 20px; }
+        @media (max-width: 768px) { .header-inner { padding: 0 20px; } .article-container { padding: 32px 20px 64px; } .article-hero img { height: 320px; } .footer-inner { padding: 0 20px; } }
+        @media (max-width: 480px) { .header-inner { padding: 0 16px; } .header-nav { gap: 20px; } .article-container { padding: 24px 16px 48px; } .article-hero img { height: 240px; } .footer-inner { flex-direction: column; gap: 16px; padding: 0 16px; } }
+    </style>
+</head>
+<body>
+    <header class="site-header"><div class="header-inner"><div class="header-logo"><a href="index.html">HOLISTIQUE</a></div><nav class="header-nav"><a href="index.html">Home</a><a href="blog.html">Journal</a><a href="about.html">About</a></nav></div></header>
+
+    <div class="article-hero">
+        <img src="https://cdn-images-1.medium.com/max/1024/1*sltc7V7BiPUa5KcsbxcBCQ.jpeg" alt="A Quieter Morning in 12 Minutes: Water, Teeth and a Little Daylight">
+    </div>
+
+    <article class="article-container">
+        <span class="article-category">Self Care</span>
+        <h1 class="article-title">A Quieter Morning in 12 Minutes: Water, Teeth and a Little Daylight</h1>
+        <p class="article-subtitle">A short, realistic morning routine for dark winter days, with the few tools I use at home and one easy habit to try before you check your phone.</p>
+        <p class="article-meta">By Yvonne &middot; Nov 21, 2026 &middot; 3 Min Read</p>
+
+        <p class="wellbeing-note">This journal piece is personal writing. It is not medical advice, and it does not promise to treat, cure or relieve any health condition.</p>
+
+        <div class="article-body">
+            <p><em>A short, realistic morning routine for dark winter days, with the few tools I use at home and one easy habit to try before you check your phone.</em></p><p><em>Two slow minutes at the sink. Photo: Sarah Chai on Pexels</em></p><p>Winter mornings in London are dark, cold and easy to rush. Alarm, phone, emails, out the door. By 9am it can feel like the day is already running you.</p><p>You don’t need a 27-step routine to change that. Here’s a 12-minute one I’d suggest, plus the few tools I use at home.</p><p><em>A quick note: some links below are affiliate links. If you buy through them, I may earn a small commission at no extra cost to you. Product descriptions are the makers’ own words, not promises from me.</em></p><h2>The 12 minutes</h2><ol><li><strong>A glass of water before your phone</strong> (2 minutes). Stand by a window if you can.</li><li><strong>Brush your teeth slowly</strong> (2 minutes). No scrolling with the other hand.</li><li><strong>Get some daylight</strong> (3 minutes). Open a window or step outside, even if it’s grey.</li><li><strong>Something slow</strong> (5 minutes). A cup of tea, a stretch or a bit of quiet. Scrolling doesn’t count.</li></ol><p>That’s all. Keep it boring on purpose. The routines that last are the simple ones.</p><h2>Water you don’t have to think about</h2><p>I drink filtered water at home from a <strong>Maverick</strong> under-sink filter. The makers say it removes chlorine, fluoride and other impurities in one unit, with no extra bolt-on filters, and it means fewer plastic bottles.</p><ul><li><a href="https://maverickpurewater.com/?sca_ref=9183324.btFjcu0VJYr">maverickpurewater.com</a>, code <strong>YVONNE15</strong></li></ul><img src="https://cdn-images-1.medium.com/max/1024/1*EWrPrRco-4xye0limQfIMA.jpeg" alt=""><p><em>Water first, phone second. Photo: Roman Odintsov on Pexels</em></p><h2>Two toothpastes I like</h2><p>Both use hydroxyapatite, a mineral found naturally in teeth, and both are free from SLS. Pick whichever suits you. The code is the same for both.</p><ul><li><strong>Nura</strong> Mineralising Toothpaste, which is low-abrasion and free from titanium dioxide. <a href="https://nurateethcare.com/?dt_id=2842464">nurateethcare.com</a>, code <strong>YVONNE</strong></li><li><strong>Gutology</strong> Organic Toothpaste, which is fluoride-free, vegan and suitable for children aged 3 and up. <a href="https://gutology.co.uk/?bg_ref=foVIdfFvEJ">gutology.co.uk</a>, code <strong>YVONNE</strong></li></ul><h2>If you’d like to add more later</h2><p>Once the basics feel easy, there are a couple of extras on my list:</p><ul><li><strong>Curo Skin</strong> filtered shower head, if hard water leaves your skin and hair feeling dry. <a href="https://www.curoskin.co.uk/VONNYLANG">curoskin.co.uk</a>, code <strong>VONNYLANG</strong></li><li><strong>Aevum</strong>, a daily longevity supplement routine. <a href="https://my-aevum.com/YVONNE10">my-aevum.com</a>, code <strong>YVONNE10</strong></li></ul><p>Foundations first, though. Extras are extras.</p><h2>Mornings with a dog</h2><p>If your morning already includes a dog walk, you’re ahead. That’s daylight, fresh air and a few phone-free minutes done.</p><p>If you love dogs, come to <strong>Paws &amp; Sound</strong> on Saturday 28 November, 7pm to 9pm, at St Philip’s Church on Earls Court Road. We start with a relaxed group dog walk, then lie back for a sound journey with crystal singing bowls while the dogs settle wherever they like. You don’t need a dog to come. <a href="https://dandelion.events/e/z7bun">Tickets</a></p><img src="https://cdn-images-1.medium.com/max/1024/1*I26kmC8bDlWBa0r0yPapnQ.jpeg" alt=""><p><em>A morning walk with the dog. Photo: Polina Tankilevitch on Pexels</em></p><h2>And for tomorrow</h2><p>If you’d like a slow Sunday rather than a slow morning, Christian Dimarco plays <strong>Medicine Music</strong> tomorrow, Sun 22 Nov, 4pm to 6pm, at AndSoul Sanctuary on Cheshire Street. You just lie down and listen. His London dates are on <a href="https://linktr.ee/christiandimarco_london">Christian’s London page</a>. <a href="https://www.eventbrite.co.uk/e/medicine-music-sunday-sound-bath-with-christian-dimarco-shoreditch-tickets-2002840190926">Tickets</a></p><p>Start with the glass of water tomorrow morning. See how it feels.</p><p>My full list of products and codes is at <a href="https://holistiqueuk.com/wellness-tools">holistiqueuk.com/wellness-tools</a>.</p><img src="https://medium.com/_/stat?event=post.clientViewed&referrerSource=full_rss&postId=14229137dd3d" width="1" height="1" alt="">
+        </div>
+
+        <div class="author-bio">
+            <p>Yvonne is a former model turned acupuncturist and sound healer. Today she organises holistic events and retreats for her community of conscious souls in London. You can find her on Instagram: <a href="https://instagram.com/yvonne.holistique/" target="_blank">@yvonne.holistique</a></p>
+        </div>
+
+        <div class="article-newsletter">
+            <p class="article-newsletter__heading">Enjoyed this article?</p>
+            <p class="article-newsletter__sub">Get new posts from Yvonne delivered to your inbox.</p>
+            <div class="article-newsletter__row">
+                <a href="newsletter.html" class="newsletter-btn">Subscribe</a>
+            </div>
+        </div>
+
+        <a href="blog-post.html" class="back-link">Back to Journal</a>
+    </article>
+
+    <footer class="site-footer"><div class="footer-inner"><div class="footer-legal"><p>Holistique UK is a trading name of WellGlow Ltd. Registered in England and Wales, company number 16173232. Registered office: 3rd Floor, 86-90 Paul Street, London EC2A 4NE.</p><p><a href="mailto:hello@holistiqueuk.com">hello@holistiqueuk.com</a> · <a href="https://www.instagram.com/holistique.uk" target="_blank" rel="noopener">Instagram</a> · <a href="refund-policy.html">Refund and cancellation policy</a> · <a href="terms.html">Terms and conditions</a> · <a href="privacy.html">Privacy policy</a></p><p class="footer-disclaimer">Acupuncture and sound sessions are traditional wellbeing practices for relaxation. They do not diagnose, treat or cure any medical condition, and they are not a substitute for advice from your GP or another qualified healthcare professional.</p><p>&copy; 2026 Holistique UK</p></div><div class="footer-social"><a href="about.html">Meet Yvonne</a><a href="https://www.instagram.com/holistique.uk" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="5"></circle><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"></circle></svg></a><a href="https://medium.com/@yvonne.holistique" target="_blank" rel="noopener" aria-label="Medium"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg></a></div></div></footer>
+
+    <script>
+    window.addEventListener('DOMContentLoaded', function() {
+        document.body.classList.add('loaded');
+    });
+    </script>
+</body>
+</html>

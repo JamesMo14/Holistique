@@ -1,5 +1,5 @@
 {
-  "lastPostNumber": 24,
+  "lastPostNumber": 28,
   "posts": [
     {
       "number": 1,
@@ -192,6 +192,38 @@
       "file": "post-24.html",
       "date": "Nov 9, 2026",
       "category": "London"
+    },
+    {
+      "number": 25,
+      "title": "Listening to Yourself in a Busy City: Small Ways to Come Home This Winter",
+      "mediumUrl": "https://medium.com/@yvonne.holistique/listening-to-yourself-in-a-busy-city-small-ways-to-come-home-this-winter-f755d1db8825?source=rss-517af46e024b------2",
+      "file": "post-25.html",
+      "date": "Nov 24, 2026",
+      "category": "Mindfulness"
+    },
+    {
+      "number": 26,
+      "title": "A Quieter Morning in 12 Minutes: Water, Teeth and a Little Daylight",
+      "mediumUrl": "https://medium.com/@yvonne.holistique/a-quieter-morning-in-12-minutes-water-teeth-and-a-little-daylight-14229137dd3d?source=rss-517af46e024b------2",
+      "file": "post-26.html",
+      "date": "Nov 21, 2026",
+      "category": "Self Care"
+    },
+    {
+      "number": 27,
+      "title": "A Simple Evening Wind-Down for Dark Winter Nights",
+      "mediumUrl": "https://medium.com/@yvonne.holistique/a-simple-evening-wind-down-for-dark-winter-nights-b914fca785a0?source=rss-517af46e024b------2",
+      "file": "post-27.html",
+      "date": "Nov 18, 2026",
+      "category": "Wellness"
+    },
+    {
+      "number": 28,
+      "title": "What to Expect at an Overnight Sound Bath (and What to Pack)",
+      "mediumUrl": "https://medium.com/@yvonne.holistique/what-to-expect-at-an-overnight-sound-bath-and-what-to-pack-65c538b11eec?source=rss-517af46e024b------2",
+      "file": "post-28.html",
+      "date": "Nov 16, 2026",
+      "category": "Mindfulness"
     }
   ]
 }

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Simple Evening Wind-Down for Dark Winter Nights — Holistique UK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { font-size: 16px; -webkit-font-smoothing: antialiased; }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 300; font-size: 18px; background: #FFFFFF; color: #111827; line-height: 1.8; overflow-x: hidden; opacity: 0; transition: opacity 0.6s ease; }
+        body.loaded { opacity: 1; }
+        a { text-decoration: none; color: inherit; } img { display: block; max-width: 100%; }
+        .site-header { position: sticky; top: 0; z-index: 100; height: 80px; background: #FFFFFF; border-bottom: 1px solid #E5E7EB; display: flex; align-items: center; }
+        .header-inner { display: flex; align-items: center; justify-content: space-between; width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+        .header-logo a { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 14px; text-transform: uppercase; letter-spacing: 0.2em; color: #111827; transition: opacity 200ms; }
+        .header-logo a:hover { opacity: 0.7; }
+        .header-nav { display: flex; align-items: center; gap: 32px; }
+        .header-nav a { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; color: #9CA3AF; transition: color 200ms; }
+        .header-nav a:hover { color: #111827; }
+        .article-hero { width: 100%; max-height: 560px; overflow: hidden; }
+        .article-hero img { width: 100%; height: 560px; object-fit: cover; }
+        .article-container { max-width: 720px; margin: 0 auto; padding: 48px 32px 80px; }
+        .article-category { display: inline-block; background: #F3F4F6; padding: 4px 12px; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #111827; }
+        .article-title { font-family: 'Marcellus', Georgia, serif; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin-top: 16px; color: #111827; }
+        .article-subtitle { font-weight: 300; font-size: 1.25rem; color: #6B7280; margin-top: 16px; line-height: 1.5; padding-left: 16px; border-left: 2px solid #E5E7EB; }
+        .article-meta { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9CA3AF; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 24px; padding-bottom: 32px; border-bottom: 1px solid #E5E7EB; }
+        .article-body { margin-top: 40px; }
+        .article-body p { margin-bottom: 24px; font-size: 18px; line-height: 1.8; color: #374151; }
+        .article-body p strong { font-weight: 600; color: #111827; }
+        .article-body p em { font-style: italic; color: #6B7280; }
+        .article-body h2 { font-family: 'Marcellus', Georgia, serif; font-size: 1.75rem; margin: 48px 0 24px; color: #111827; line-height: 1.2; }
+        .article-body ul { margin: 0 0 24px 0; padding-left: 0; list-style: none; }
+        .article-body ul li { padding: 8px 0 8px 24px; position: relative; font-size: 18px; line-height: 1.8; color: #374151; }
+        .article-body ul li::before { content: ''; position: absolute; left: 0; top: 18px; width: 6px; height: 6px; background: #111827; border-radius: 50%; }
+        .article-body blockquote { margin: 32px 0; padding: 24px 32px; border-left: 3px solid #111827; background: #F9FAFB; font-style: italic; color: #374151; }
+        .article-body .separator { text-align: center; margin: 48px 0; color: #D1D5DB; font-size: 1.5rem; letter-spacing: 0.5em; }
+        .article-body a { color: #111827; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+        .article-body a:hover { color: #6B7280; }
+        .author-bio { margin-top: 64px; padding-top: 32px; border-top: 1px solid #E5E7EB; font-size: 15px; color: #6B7280; line-height: 1.7; }
+        .back-link { display: inline-block; margin-top: 48px; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 13px; text-transform: uppercase; letter-spacing: 0.1em; color: #9CA3AF; transition: color 200ms; }
+        .back-link:hover { color: #111827; }
+        .back-link::before { content: '\2190\00a0\00a0'; }
+        .article-newsletter { margin-top: 48px; padding: 32px; border: 2px solid #111827; text-align: center; }
+        .article-newsletter__heading { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 15px; color: #111827; margin-bottom: 4px; }
+        .article-newsletter__sub { font-size: 14px; color: #6B7280; margin-bottom: 16px; }
+        .article-newsletter__row { display: flex; gap: 8px; justify-content: center; }
+        .article-newsletter__row .newsletter-input { flex: 1; border: 1px solid #E5E7EB; background: #F9FAFB; padding: 12px; font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 300; color: #111827; }
+        .article-newsletter__row .newsletter-input::placeholder { color: #9CA3AF; }
+        .article-newsletter__row .newsletter-btn { background: #111827; color: #FFFFFF; text-transform: uppercase; letter-spacing: 0.1em; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 12px; padding: 12px 24px; border: none; cursor: pointer; transition: background 200ms; white-space: nowrap; }
+        .article-newsletter__row .newsletter-btn:hover { background: #000000; }
+        .article-newsletter__row a.newsletter-btn { text-align: center; }
+        .article-newsletter__row .newsletter-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+        .newsletter-message { margin-top: 8px; font-size: 13px; text-align: center; }
+        .newsletter-message.success { color: #059669; }
+        .newsletter-message.error { color: #DC2626; }
+        @media (max-width: 480px) { .article-newsletter__row { flex-direction: column; } }
+        .site-footer { background: #F9FAFB; border-top: 1px solid #E5E7EB; padding: 32px 0; }
+        .footer-inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 28px; max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+        .footer-legal { flex: 1; min-width: 0; }
+        .footer-legal p { font-family: 'Inter', sans-serif; font-size: 13px; line-height: 1.65; color: #6B7280; text-transform: none; letter-spacing: 0; margin: 0 0 8px; }
+        .footer-legal a { color: #226663; text-decoration: underline; text-underline-offset: 2px; }
+        .footer-disclaimer { font-size: 12px; color: #9CA3AF; }
+        .wellbeing-note { font-size: 13px; line-height: 1.6; color: #6B7280; background: #F9FAFB; border: 1px solid #E5E7EB; padding: 12px 14px; margin: 0 0 28px; }
+        .footer-copy { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9CA3AF; text-transform: uppercase; letter-spacing: 0.1em; }
+        .footer-social { display: flex; gap: 20px; }
+        .footer-social a { display: flex; align-items: center; color: #9CA3AF; transition: color 200ms; }
+        .footer-social a:hover { color: #111827; }
+        .footer-social svg { width: 20px; height: 20px; }
+        @media (max-width: 768px) { .header-inner { padding: 0 20px; } .article-container { padding: 32px 20px 64px; } .article-hero img { height: 320px; } .footer-inner { padding: 0 20px; } }
+        @media (max-width: 480px) { .header-inner { padding: 0 16px; } .header-nav { gap: 20px; } .article-container { padding: 24px 16px 48px; } .article-hero img { height: 240px; } .footer-inner { flex-direction: column; gap: 16px; padding: 0 16px; } }
+    </style>
+</head>
+<body>
+    <header class="site-header"><div class="header-inner"><div class="header-logo"><a href="index.html">HOLISTIQUE</a></div><nav class="header-nav"><a href="index.html">Home</a><a href="blog.html">Journal</a><a href="about.html">About</a></nav></div></header>
+
+    <div class="article-hero">
+        <img src="https://cdn-images-1.medium.com/max/1024/1*HPY5PtFkczahwepST-ZitA.jpeg" alt="A Simple Evening Wind-Down for Dark Winter Nights">
+    </div>
+
+    <article class="article-container">
+        <span class="article-category">Wellness</span>
+        <h1 class="article-title">A Simple Evening Wind-Down for Dark Winter Nights</h1>
+        <p class="article-subtitle">Five small steps from lamp light to lights out, a few tools I use at home, and some gentle sound evenings in London if you want help switching off.</p>
+        <p class="article-meta">By Yvonne &middot; Nov 18, 2026 &middot; 3 Min Read</p>
+
+        <p class="wellbeing-note">This journal piece is personal writing. It is not medical advice, and it does not promise to treat, cure or relieve any health condition.</p>
+
+        <div class="article-body">
+            <p><em>Five small steps from lamp light to lights out, a few tools I use at home, and some gentle sound evenings in London if you want help switching off.</em></p><p><em>One lamp, not the big light. Photo: Dmytro Kormylets on Pexels</em></p><p>When it’s dark by half four, the evenings can feel very long, and also strangely rushed. We go straight from laptop to sofa to phone to bed, and then wonder why our minds are still racing.</p><p>I don’t think you need a perfect bedtime routine. You just need a few signals that tell your body the day is ending. Here’s a simple version.</p><p><em>A quick note: some links below are affiliate links. If you buy through them, I may earn a small commission at no extra cost to you. Product descriptions are the makers’ own words, not promises from me.</em></p><h2>Five small steps</h2><p><strong>1. Turn the big light off.</strong> One or two lamps make the house feel calmer straight away.</p><p><strong>2. Have a warm shower or wash your face.</strong> It marks the change from day to evening. If your skin feels tight after showering in hard London water, I use a <strong>Curo Skin</strong> filtered shower head. <a href="https://www.curoskin.co.uk/VONNYLANG">curoskin.co.uk</a>, code <strong>VONNYLANG</strong></p><p><strong>3. Make a warm drink with no caffeine.</strong> <strong>Aduna</strong> Cacao Tea is naturally caffeine-free and a favourite at our events. <a href="https://aduna.com/?dt_id=2433464">aduna.com</a>, code <strong>VONNY20</strong></p><p><strong>4. Put your phone to bed first.</strong> Charge it in another room, or at least out of arm’s reach.</p><p><strong>5. Do something slow.</strong> Stretch on the floor, read a paper book, or just sit with your tea.</p><img src="https://cdn-images-1.medium.com/max/1024/1*IjWM8chJXVN5qNElIX3oCQ.jpeg" alt=""><p><em>A warm cup and a blanket. Photo: Kaboompics.com on Pexels</em></p><h2>The grounding mat</h2><p>One thing I use at home is a <strong>Down to Ground</strong> grounding sleep mat. It slips under your fitted sheet, and you simply sleep on it. The makers link it with falling asleep more easily and waking more rested. I’d suggest trying it for a couple of weeks and noticing for yourself.</p><ul><li><a href="https://downtoground.co/?snowball=VONNY10">downtoground.co</a>, code <strong>VONNY10</strong></li></ul><h2>Optional extras</h2><ul><li>If face cream is part of your routine, <strong>Iron Chin</strong> is a light, fast-absorbing moisturiser with hyaluronic acid, jojoba and aloe. <a href="https://amzn.eu/d/0fq1lsg6">Amazon</a>, code <strong>YVONNE10</strong></li><li>For couples, <strong>For Play</strong> chocolates come with play cards and can turn into a playful evening ritual. <a href="https://forplay.co.uk/123">forplay.co.uk</a>, code <strong>VONNY15</strong></li><li>If ceremony is part of your practice, <strong>Four Visions</strong> sell hapé and ritual tools. You’ll find them on my <a href="https://holistiqueuk.com/wellness-tools">wellness tools page</a>.</li></ul><p>None of these are essential. The five steps matter more than anything you buy.</p><h2>When you need someone else to do the switching off</h2><p>Some weeks, no routine will help, and what you need is to lie down and let someone else hold the space. That’s what a sound bath is for. These are coming up:</p><ul><li><strong>Into Stillness</strong> with Christian Dimarco, Fri 20 Nov, 7pm, The Amadeus, Little Venice. You lie back in a chapel and let the week go. <a href="https://www.eventbrite.co.uk/e/into-stillness-a-sound-journey-with-christian-dimarco-tickets-2002314535677">Tickets</a></li><li><strong>Medicine Music</strong> with Christian Dimarco, Sun 22 Nov, 4pm to 6pm, AndSoul Sanctuary, Cheshire Street. A Sunday reset before the week starts. <a href="https://www.eventbrite.co.uk/e/medicine-music-sunday-sound-bath-with-christian-dimarco-shoreditch-tickets-2002840190926">Tickets</a></li></ul><p>Christian’s dates are on <a href="https://linktr.ee/christiandimarco_london">his London page</a>.</p><ul><li><strong>Paws &amp; Sound</strong>, Sat 28 Nov, 7pm to 9pm, St Philip’s Church, Earls Court Road. A group dog walk, then a sound journey with crystal singing bowls while your dog settles wherever they like. You don’t need a dog to come. <a href="https://dandelion.events/e/z7bun">Tickets</a></li></ul><img src="https://cdn-images-1.medium.com/max/500/1*YvxGxqL6lHtR4WTCiBeh2w.jpeg" alt=""><p><em>Sound healing with gong and flowers. Photo: Holistique UK</em></p><p>Many people say they sleep better on the night of a sound bath. Everyone’s different, though, and it isn’t a medical treatment. If sleep is a real struggle, please speak to your GP.</p><p>Tonight, try just one of the five steps. That’s enough to start.</p><img src="https://medium.com/_/stat?event=post.clientViewed&referrerSource=full_rss&postId=b914fca785a0" width="1" height="1" alt="">
+        </div>
+
+        <div class="author-bio">
+            <p>Yvonne is a former model turned acupuncturist and sound healer. Today she organises holistic events and retreats for her community of conscious souls in London. You can find her on Instagram: <a href="https://instagram.com/yvonne.holistique/" target="_blank">@yvonne.holistique</a></p>
+        </div>
+
+        <div class="article-newsletter">
+            <p class="article-newsletter__heading">Enjoyed this article?</p>
+            <p class="article-newsletter__sub">Get new posts from Yvonne delivered to your inbox.</p>
+            <div class="article-newsletter__row">
+                <a href="newsletter.html" class="newsletter-btn">Subscribe</a>
+            </div>
+        </div>
+
+        <a href="blog-post.html" class="back-link">Back to Journal</a>
+    </article>
+
+    <footer class="site-footer"><div class="footer-inner"><div class="footer-legal"><p>Holistique UK is a trading name of WellGlow Ltd. Registered in England and Wales, company number 16173232. Registered office: 3rd Floor, 86-90 Paul Street, London EC2A 4NE.</p><p><a href="mailto:hello@holistiqueuk.com">hello@holistiqueuk.com</a> · <a href="https://www.instagram.com/holistique.uk" target="_blank" rel="noopener">Instagram</a> · <a href="refund-policy.html">Refund and cancellation policy</a> · <a href="terms.html">Terms and conditions</a> · <a href="privacy.html">Privacy policy</a></p><p class="footer-disclaimer">Acupuncture and sound sessions are traditional wellbeing practices for relaxation. They do not diagnose, treat or cure any medical condition, and they are not a substitute for advice from your GP or another qualified healthcare professional.</p><p>&copy; 2026 Holistique UK</p></div><div class="footer-social"><a href="about.html">Meet Yvonne</a><a href="https://www.instagram.com/holistique.uk" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="5"></circle><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"></circle></svg></a><a href="https://medium.com/@yvonne.holistique" target="_blank" rel="noopener" aria-label="Medium"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg></a></div></div></footer>
+
+    <script>
+    window.addEventListener('DOMContentLoaded', function() {
+        document.body.classList.add('loaded');
+    });
+    </script>
+</body>
+</html>
