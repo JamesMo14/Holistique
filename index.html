@@ -949,6 +949,78 @@
             text-align: center;
         }
 
+        .home-recommends {
+            max-width: 760px;
+            margin: 0 auto 2.5rem;
+            width: 100%;
+        }
+
+        .home-recommends__title {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            color: #1a1a1a;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .home-recommends__intro {
+            text-align: center;
+            color: #666;
+            font-size: 0.9375rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .home-recommends .recommends {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin: 0;
+            padding: 0;
+        }
+
+        .home-recommends .recommends__item a {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 0.85rem 1.1rem;
+            background: #fff;
+            border-radius: var(--radius-md);
+            text-decoration: none;
+            color: inherit;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            transition: transform 0.25s var(--ease-out-expo), box-shadow 0.25s ease;
+        }
+
+        .home-recommends .recommends__title {
+            font-family: var(--font-heading);
+            font-size: 1.05rem;
+            color: #1a1a1a;
+            line-height: 1.35;
+        }
+
+        .home-recommends .recommends__go {
+            flex: none;
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            color: var(--color-teal);
+        }
+
+        @media (hover: hover) {
+            .home-recommends .recommends__item a:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+            }
+        }
+
+        .home-recommends .recommends__item a:focus-visible {
+            outline: 2px solid var(--color-teal);
+            outline-offset: 3px;
+        }
+
         /* ============================================
            GALLERY — Scroll-driven photo expansion
            ============================================ */
@@ -1731,6 +1803,12 @@
                 grid-template-columns: 1fr;
             }
 
+            .home-recommends .recommends__item a {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 0.35rem;
+            }
+
             .gallery__row--duo,
             .gallery__row--trio-left,
             .gallery__row--trio-right {
@@ -2081,7 +2159,7 @@
                             <span class="event-card__tag">Amersham</span>
                         </div>
                     </a>
-                    <a href="https://dandelion.events/e/g5lfk" class="event-card stagger-item" target="_blank" rel="noopener">
+                    <a href="https://www.eventbrite.co.uk/e/holistic-marketplace-chinese-tea-ceremony-tickets-2005564299809" class="event-card stagger-item" target="_blank" rel="noopener">
                         <img class="event-card__img" data-pixel-reveal
                              src="photos/events/6b0ac9f85a63e7a952458488.jpg" alt="Holistic Marketplace &amp; Chinese Tea Ceremony" loading="lazy" crossorigin="anonymous">
                         <div class="event-card__body">
@@ -2091,10 +2169,25 @@
                             <span class="event-card__tag">London</span>
                         </div>
                     </a>
+                    <a href="https://www.eventbrite.co.uk/e/christian-dimarco-concert-sound-journey-tickets-2005564305827" class="event-card stagger-item" target="_blank" rel="noopener">
+                        <img class="event-card__img" data-pixel-reveal
+                             src="photos/events/6b0aca635a63e7a9524585d1.jpg" alt="Into Stillness: Christian Dimarco Concert (Sound Journey)" loading="lazy" crossorigin="anonymous">
+                        <div class="event-card__body">
+                            <p class="event-card__date">May 30, 2027 &middot; 4:00 PM</p>
+                            <h3 class="event-card__title">Into Stillness: Christian Dimarco Concert (Sound Journey)</h3>
+                            <p class="event-card__desc">Sunday 30 May 2027, 4 to 6pm The Amadeus, 50 Shirland Road, Little Venice, London W9 2JA Nearest station: Warwick Avenue Come and lie down in a...</p>
+                            <span class="event-card__tag">London</span>
+                        </div>
+                    </a>
 <!-- HOMEPAGE-EVENTS-END -->
             </div>
             <div class="events__cta reveal">
                 <a href="events.html" class="btn btn--teal">View All Events</a>
+            </div>
+            <div class="home-recommends" id="home-recommends" hidden>
+                <h3 class="home-recommends__title">Holistique Recommends</h3>
+                <p class="home-recommends__intro">Events from friends of Holistique that we love.</p>
+                <ul class="recommends" id="home-recommends-list"></ul>
             </div>
         </section>
 
@@ -2479,28 +2572,42 @@
         // SECTION SNAPPING — GSAP ScrollTrigger.snap
         // ============================================
         function initSnapScrolling() {
-            // Desktop only — skip snap on mobile for free scroll experience
+            // Desktop only — skip snap on mobile for free scroll experience.
+            // Positions are measured on each snap so a section that grows after load
+            // (the recommends list, or a second row of event cards) stays readable.
+            // The last panel is also taller than the viewport; once you are past its
+            // top, scroll freely so the form and footer are not pulled back.
             if (window.innerWidth >= 768) {
-                var panels = gsap.utils.toArray('.panel');
-                var maxScroll = ScrollTrigger.maxScroll(window);
-
-                // Include position 0 (hero) so users can snap back to the top
-                var snapPositions = [0];
-                panels.forEach(function(panel) {
-                    var absoluteTop = panel.getBoundingClientRect().top + window.scrollY;
-                    snapPositions.push(Math.min(absoluteTop / maxScroll, 1));
-                });
-
-                // The last panel (Join Our Community + newsletter form) is taller than the
-                // viewport, so scroll freely once past its top — otherwise snap keeps pulling
-                // the form's submit button and the footer back out of view.
-                var lastSnap = snapPositions[snapPositions.length - 1];
-                var snapToPanel = gsap.utils.snap(snapPositions);
+                function measureSnap() {
+                    var maxScroll = ScrollTrigger.maxScroll(window) || 1;
+                    var viewH = window.innerHeight;
+                    var snapPositions = [0];
+                    var freeRanges = [];
+                    gsap.utils.toArray('.panel').forEach(function(panel) {
+                        var absoluteTop = panel.getBoundingClientRect().top + window.scrollY;
+                        snapPositions.push(Math.min(absoluteTop / maxScroll, 1));
+                        var extra = panel.offsetHeight - viewH;
+                        if (extra > 48) {
+                            freeRanges.push({
+                                start: (absoluteTop + 8) / maxScroll,
+                                end: Math.min((absoluteTop + extra) / maxScroll, 1)
+                            });
+                        }
+                    });
+                    return { snapPositions: snapPositions, freeRanges: freeRanges };
+                }
 
                 snapInstance = ScrollTrigger.create({
                     snap: {
                         snapTo: function(value) {
-                            return value > lastSnap ? value : snapToPanel(value);
+                            var measured = measureSnap();
+                            var lastSnap = measured.snapPositions[measured.snapPositions.length - 1];
+                            if (value > lastSnap) return value;
+                            for (var r = 0; r < measured.freeRanges.length; r++) {
+                                var range = measured.freeRanges[r];
+                                if (value > range.start && value < range.end) return value;
+                            }
+                            return gsap.utils.snap(measured.snapPositions)(value);
                         },
                         duration: { min: 0.2, max: 0.6 },
                         delay: 0.1,
@@ -3313,5 +3420,16 @@ window.addEventListener('load',function(){
   gsap.delayedCall(2.1,function(){gsap.to(window,{scrollTo:{y:target,offsetY:0},duration:.6});});
  }
 });
-</script></body>
+</script>
+<script src="recommends.js"></script>
+<script>
+HolistiqueRecommends.mount({
+    sectionId: 'home-recommends',
+    listId: 'home-recommends-list',
+    onReady: function () {
+        if (window.ScrollTrigger) window.ScrollTrigger.refresh();
+    }
+});
+</script>
+</body>
 </html>

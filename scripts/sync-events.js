@@ -2,8 +2,8 @@
  * Eventbrite + Dandelion -> Holistique UK Events Sync
  *
  * Fetches upcoming events from Eventbrite and Dandelion, merges them into one
- * deduplicated list (Dandelion is the preferred booking link, unless the event is
- * in DESIGNMYNIGHT_TICKETS), fetches past events from Eventbrite, updates
+ * deduplicated list (Eventbrite is the booking link whenever the event has an
+ * Eventbrite page), fetches past events from Eventbrite, updates
  * events-manifest.json, and injects event cards into events.html and index.html.
  *
  * Either source may fail on its own and the sync carries on with the other; it
@@ -266,74 +266,10 @@ function normaliseTitle(title) {
     return decodeEntities(title).toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
 }
 
-// DesignMyNight is the ticketing partner. `match` is a substring of the normalised
-// title (lowercase, punctuation turned into spaces). Optional `date` (YYYY-MM-DD,
-// London local) and `venue` (substring of the normalised venue name) tell listings
-// that share a title apart; when either is set, it has to match as well, so the
-// title on its own is not enough. A hit replaces the card link, the JSON-LD booking
-// URL, and the manifest url. Events that are not listed keep their Dandelion or
-// Eventbrite link. Past events are not passed through this list.
-const DESIGNMYNIGHT_TICKETS = [
-    {
-        match: 'the sound within',
-        url: 'https://www.designmynight.com/london/whats-on/sound-bath/the-sound-within-an-immersive-sound-journey-with-christian-dimarco?t=tickets',
-    },
-    {
-        match: 'into stillness',
-        url: 'https://www.designmynight.com/london/whats-on/sound-bath/into-stillness-a-sound-journey-with-christian-dimarco?t=tickets',
-    },
-    {
-        match: 'medicine music',
-        url: 'https://www.designmynight.com/london/whats-on/sound-bath/medicine-music-a-journey-through-sound-with-christian-dimarco?t=tickets',
-    },
-    {
-        match: 'sacred sounds',
-        url: 'https://www.designmynight.com/london/whats-on/sound-bath/sacred-sounds-an-overnight-journey-with-music-gongs?t=tickets',
-    },
-    {
-        match: 'paws sound',
-        url: 'https://www.designmynight.com/london/whats-on/sound-bath/paws-sound-dog-friendly-sound-healing-experience?t=tickets',
-    },
-    {
-        // Sat 14 Nov 2026, Social Yoga Fish Island, 14:30–17:30. DesignMyNight's
-        // unsuffixed slug is the 20 Nov Amadeus evening, not this workshop.
-        match: 'chinese tea ceremony',
-        date: '2026-11-14',
-        venue: 'fish island',
-        url: 'https://www.designmynight.com/london/whats-on/classes/chinese-tea-ceremony-workshop-1?t=tickets',
-    },
-    {
-        // Fri 20 Nov 2026, The Amadeus, 18:00–21:00 (Holistic Market & Chinese Tea Ceremony).
-        match: 'chinese tea ceremony',
-        date: '2026-11-20',
-        venue: 'amadeus',
-        url: 'https://www.designmynight.com/london/whats-on/classes/chinese-tea-ceremony-workshop?t=tickets',
-    },
-];
-
-function designMyNightTicketUrl(event) {
-    const title = normaliseTitle(event && event.name);
-    if (!title) return null;
-    const date = String((event && event.startLocal) || '').slice(0, 10);
-    const venue = normaliseTitle(event && event.venueName);
-    const hit = DESIGNMYNIGHT_TICKETS.find(entry => {
-        if (!entry.match || !title.includes(entry.match)) return false;
-        if (entry.date && entry.date !== date) return false;
-        if (entry.venue && !venue.includes(normaliseTitle(entry.venue))) return false;
-        return true;
-    });
-    return hit ? hit.url : null;
-}
-
-function applyDesignMyNightTickets(events) {
-    for (const event of events) {
-        const ticketUrl = designMyNightTicketUrl(event);
-        if (!ticketUrl || ticketUrl === event.url) continue;
-        const when = String(event.startLocal || '').slice(0, 10);
-        console.log(`  DesignMyNight tickets: ${event.name}${when ? ` (${when})` : ''}`);
-        event.url = ticketUrl;
-    }
-}
+// Booking link for every upcoming card, the homepage cards, and the Event JSON-LD:
+// the Eventbrite page when this sync has one. A listing that exists only on
+// Dandelion keeps that URL, because there is no Eventbrite page to point at.
+// Other ticket sites are not substituted in.
 
 const UK_POSTCODE = /\s*\b([A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2})$/i;
 
@@ -412,8 +348,9 @@ function fromDandelion(event) {
     };
 }
 
-// One card per event: Dandelion's booking link, and Dandelion's fields wherever it has
-// them, with gaps filled from the Eventbrite copy.
+// One card per event: Eventbrite's booking link when we have it, and Dandelion's
+// title, image, description and venue wherever Dandelion has them, with gaps
+// filled from the Eventbrite copy.
 function combinePair(d, e) {
     const pick = field => (d[field] ? d[field] : e[field]);
     return {
@@ -421,7 +358,7 @@ function combinePair(d, e) {
         id: d.id,
         name: pick('name'),
         descriptionText: pick('descriptionText'),
-        url: pick('url'),
+        url: e.url || d.url,
         startLocal: pick('startLocal'),
         endLocal: pick('endLocal'),
         startMs: Number.isNaN(d.startMs) ? e.startMs : d.startMs,
@@ -740,6 +677,20 @@ function generateEventsPagePastCard(event) {
                     </a>`;
 }
 
+// The homepage previews the next upcoming events. It keeps at least three cards,
+// and if the last of those shares a London day with any later events it keeps
+// those too, so two listings on the same afternoon are not split apart.
+function forHomepage(events) {
+    const minimum = 3;
+    if (events.length <= minimum) return events.slice();
+    let count = minimum;
+    const dayOf = (event) => String(event.startLocal || '').slice(0, 10);
+    while (count < events.length && dayOf(events[count]) && dayOf(events[count]) === dayOf(events[count - 1])) {
+        count++;
+    }
+    return events.slice(0, count);
+}
+
 function generateHomepageCard(event) {
     const { name, desc, dateStr, imageUrl, location, eventUrl } = upcomingCardFields(event);
 
@@ -823,7 +774,6 @@ async function main() {
     });
     const { upcoming: upcomingEvents, summary } = mergeUpcoming(dandelionModels, (ebUpcoming || []).map(fromEventbrite));
     logSourceSummary(summary);
-    applyDesignMyNightTickets(upcomingEvents);
 
     console.log('Self-hosting upcoming event images...');
     await mirrorEventImages(upcomingEvents, manifest.upcoming);
@@ -912,14 +862,14 @@ async function main() {
         console.warn('  Warning: events.html not found. Skipping events page update.');
     }
 
-    // ── Update index.html (top 3 upcoming) ──────────────────────────────────
+    // ── Update index.html (next upcoming events, same London day kept together) ──
 
     if (fs.existsSync(INDEX_PATH)) {
         let indexHtml = fs.readFileSync(INDEX_PATH, 'utf8');
 
-        const top3 = upcomingEvents.slice(0, 3);
-        const homepageContent = top3.length > 0
-            ? top3.map(e => generateHomepageCard(e)).join('\n')
+        const homepageEvents = forHomepage(upcomingEvents);
+        const homepageContent = homepageEvents.length > 0
+            ? homepageEvents.map(e => generateHomepageCard(e)).join('\n')
             : '                    <p class="events__empty stagger-item">Events are coming soon. Follow us on <a href="https://instagram.com/yvonne.holistique/" target="_blank">Instagram</a> for updates.</p>';
 
         const updatedIndex = replaceSection(
@@ -930,7 +880,7 @@ async function main() {
         );
         if (updatedIndex && updatedIndex !== indexHtml) {
             fs.writeFileSync(INDEX_PATH, updatedIndex, 'utf8');
-            console.log('  Updated index.html with top 3 upcoming events.');
+            console.log(`  Updated index.html with ${homepageEvents.length} upcoming event(s).`);
         } else if (updatedIndex) {
             console.log('  index.html already up to date.');
         } else {
