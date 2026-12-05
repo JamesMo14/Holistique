@@ -37,7 +37,7 @@ Change content at its source. Edits made directly to the synced parts of the pag
 |---|---|---|
 | Upcoming events | Dandelion (titles, images and descriptions) and Eventbrite (the booking link) | Synced every 6 hours. Events listed on both platforms appear once. Cards and event structured data link to Eventbrite when that page exists. |
 | Past events | Eventbrite | Synced every 6 hours |
-| Holistique Recommends | The "Holistique Recommends" group on Linktree (`linktr.ee/holistiqueuk`) | Synced every 6 hours into `data/recommends.json`, then shown on the What's On page and the homepage. |
+| Holistique Recommends | The "Holistique Recommends" group on Linktree (`linktr.ee/holistiqueuk`) | Not on a timer. Run the workflow from Actions, or send a `linktree-updated` repository dispatch, when the group changes. The page also hides an item once the date in its title has passed. |
 | Wellness tools and discount codes | Linktree (`linktr.ee/holistiqueuk`) | Synced every 6 hours (currently failing, see known issues) |
 | Journal articles | Medium (`@yvonne.holistique`) | Synced on the 1st and 15th of each month |
 | Newsletter signups | Brevo form (Yvonne's Brevo account) | Embedded on the homepage and at `/newsletter`. Emails about new articles are sent by hand as Brevo campaigns. |

@@ -12,6 +12,9 @@
  *
  * Run: node scripts/sync-recommends.js
  *
+ * The GitHub workflow is not on a timer. It runs from the Actions tab
+ * (workflow_dispatch) or from a repository_dispatch of type linktree-updated.
+ *
  * No env vars, no secrets required.
  */
 
