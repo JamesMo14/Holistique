@@ -35,14 +35,15 @@ Change content at its source. Edits made directly to the synced parts of the pag
 
 | Content | Source | How it reaches the site |
 |---|---|---|
-| Upcoming events | Dandelion (organiser page "holistique", which is the booking link) and Eventbrite | Synced every 6 hours. Events listed on both platforms appear once. |
+| Upcoming events | Dandelion (titles, images and descriptions) and Eventbrite (the booking link) | Synced every 6 hours. Events listed on both platforms appear once. Cards and event structured data link to Eventbrite when that page exists. |
 | Past events | Eventbrite | Synced every 6 hours |
+| Holistique Recommends | The "Holistique Recommends" group on Linktree (`linktr.ee/holistiqueuk`) | Synced every 6 hours into `data/recommends.json`, then shown on the What's On page and the homepage. |
 | Wellness tools and discount codes | Linktree (`linktr.ee/holistiqueuk`) | Synced every 6 hours (currently failing, see known issues) |
 | Journal articles | Medium (`@yvonne.holistique`) | Synced on the 1st and 15th of each month |
 | Newsletter signups | Brevo form (Yvonne's Brevo account) | Embedded on the homepage and at `/newsletter`. Emails about new articles are sent by hand as Brevo campaigns. |
 | Everything else (text, photos, pages) | The HTML files in this repository | Edit with Grok and push |
 
-You can run any of the three syncs on demand: open the **Actions** tab, pick the workflow, and click **Run workflow**.
+You can run any of the syncs on demand: open the **Actions** tab, pick the workflow, and click **Run workflow**.
 
 ## Accounts and services the site depends on
 

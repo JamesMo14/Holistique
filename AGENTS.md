@@ -38,6 +38,7 @@ Bots commit directly to `main` as `github-actions[bot]`, several times a day. Yo
 |---|---|---|---|---|
 | Sync Eventbrite Events | Every 6 hours, on the hour | `scripts/sync-events.js` | Dandelion feed (`dandelion.events/o/holistique/events.json`, no auth) and Eventbrite API | `events-manifest.json`, `events.html`, `index.html` |
 | Sync Linktree Wellness Tools | Every 6 hours, at half past | `scripts/sync-linktree.js` | linktr.ee/holistiqueuk | `linktree-manifest.json`, `wellness-tools.html` |
+| Sync Holistique Recommends | Every 6 hours, at minute 45 | `scripts/sync-recommends.js` | The "Holistique Recommends" group on linktr.ee/holistiqueuk | `data/recommends.json` |
 | Sync Medium Posts | 09:00 on the 1st and 15th | `scripts/sync-medium.js`, then `scripts/send-newsletter.js` | Medium RSS feed for @yvonne.holistique | `posts-manifest.json`, new `post-N.html` files, `blog-post.html`. Its newsletter-email step is switched off (see rule 6). |
 
 The repository secrets are under Settings → Secrets and variables → Actions:
@@ -60,7 +61,8 @@ A deploy shows up in the Actions tab as a `pages-build-deployment` run.
    Change the content at its source instead: events in Dandelion and Eventbrite, wellness tools in Linktree, articles on Medium. To change how the cards look, edit the HTML template inside the matching script.
    **Events merge:** Yvonne lists each event on both platforms.
    - **Matching:** `sync-events.js` pairs the two copies by the same start instant. Failing that, it pairs events on the same London day whose normalised titles contain one another.
-   - **Rendering a pair:** one card, using Dandelion's link, image, description and title, with any gaps filled from Eventbrite. Events in `DESIGNMYNIGHT_TICKETS` (`scripts/sync-events.js`) use that DesignMyNight ticket URL instead, on the What's On cards, the homepage cards, and the Event JSON-LD.
+   - **Rendering a pair:** one card, using Dandelion's title, image, description and venue, with any gaps filled from Eventbrite. The booking link on the What's On cards, the homepage cards, and the Event JSON-LD `url` / `offers.url` is the Eventbrite page whenever the sync has one. A Dandelion-only listing keeps its Dandelion URL. Other ticket sites are not substituted in.
+   - **Homepage:** `index.html` shows the next upcoming events, at least three, and any later event that starts on the same London day as the last of those, so two listings on the same afternoon stay together.
    - **Stragglers:** an event listed on only one platform still gets a card, from that platform.
    - **Times:** Dandelion times can carry non-UK offsets. They are converted to London time.
    - **Outages:** if one source fails, the sync carries on with the other; it exits 1 only when both fail. Past events (Eventbrite only) are left untouched when Eventbrite is down.
@@ -81,6 +83,7 @@ A deploy shows up in the Actions tab as a `pages-build-deployment` run.
 
      `<` is escaped in the JSON so event text can't close the script tag.
 3. **Wellness-tool descriptions** can be hand-written in the `enrichment` map of `linktree-manifest.json`. When sources disagree, hand-written `enrichment` wins over `auto_enrichment` (read from each product site's Open Graph tags), which wins over Linktree. `node scripts/sync-linktree.js --refresh-auto` refetches only the automatic entries.
+   **Holistique Recommends** (friends' and partner events, under upcoming events on `events.html` and in a short list on the homepage) is not hand-written. `scripts/sync-recommends.js` reads the Linktree group titled "Holistique Recommends" and writes `data/recommends.json`. The pages render that file in the browser. Do not add those events to the Event JSON-LD. If a run cannot fetch or parse Linktree, it leaves the file as it is. An empty group writes an empty list and the section stays hidden.
 4. **Site-wide changes affect every page.** Each HTML file has its own copy of the header, footer, newsletter box and contact links. Search for every copy and update them all. Also update the page template inside `scripts/sync-medium.js`, or the next generated article will still have the old design.
 5. **Articles:** `sync-medium.js` only creates posts that aren't already in `posts-manifest.json`. It never regenerates an existing `post-N.html`, so hand edits to those files are safe. It doesn't touch `sitemap.xml`, so add new pages there yourself.
 6. **Newsletter signups go to Brevo only.** The official Brevo form is embedded as an iframe in the `#newsletter` block on `index.html` and on `newsletter.html`. Every other page's newsletter box is just a "Subscribe" link to `newsletter.html`, and so is the box in the article template in `scripts/sync-medium.js`. Don't rebuild the form as a custom one. To change its fields or styling, edit it in Brevo (Contacts → Forms). If the embed URL changes, copy the new one from Brevo's Share → Iframe option and replace the `src` in both files. The iframe is 390px tall, or 480px on narrow screens, to fit the form; Brevo's suggested 305px cuts off the Subscribe button.
@@ -91,7 +94,7 @@ A deploy shows up in the Actions tab as a `pages-build-deployment` run.
 ## Checking your work
 
 - To preview locally, run `python -m http.server 8000` (or `npx serve`) in the repository root, then open http://localhost:8000.
-- To run a sync locally, use `node scripts/sync-linktree.js` or `node scripts/sync-medium.js`; neither needs secrets. Without `EVENTBRITE_TOKEN` and `EVENTBRITE_ORG_ID` set, `node scripts/sync-events.js` runs Dandelion-only for upcoming events, drops any Eventbrite-only straggler, and leaves past events as they are. Don't commit that output; the scheduled workflow has the secrets. Syncs change files, so only commit their output if you meant to.
+- To run a sync locally, use `node scripts/sync-linktree.js`, `node scripts/sync-recommends.js`, or `node scripts/sync-medium.js`; none of these need secrets. Without `EVENTBRITE_TOKEN` and `EVENTBRITE_ORG_ID` set, `node scripts/sync-events.js` runs Dandelion-only for upcoming events, drops any Eventbrite-only straggler, and leaves past events as they are. Don't commit that output; the scheduled workflow has the secrets. Syncs change files, so only commit their output if you meant to.
 - After pushing, wait for the `pages-build-deployment` run in the Actions tab to finish, then reload https://holistiqueuk.com.
 
 ## About page and community gallery

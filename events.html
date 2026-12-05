@@ -242,6 +242,41 @@
         .events-listing__alt .btn {
             white-space: normal; text-align: center; line-height: 1.45; max-width: 28rem;
         }
+        .events-listing--recommends { padding-top: 1rem; }
+        .events-listing__intro {
+            text-align: center; max-width: 36rem; margin: 0.75rem auto 0;
+            color: #666; font-size: 1.0625rem; line-height: 1.6;
+        }
+        .recommends {
+            list-style: none; display: flex; flex-direction: column; gap: 0.75rem;
+            margin: 2rem auto 0; max-width: 760px; padding: 0;
+        }
+        .recommends__item a {
+            display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+            padding: 1rem 1.25rem; background: var(--color-offwhite);
+            border-radius: var(--radius-md); text-decoration: none; color: inherit;
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: transform 0.25s var(--ease-out-expo), box-shadow 0.25s ease;
+        }
+        .recommends__title {
+            font-family: var(--font-heading); font-size: 1.125rem;
+            color: #1a1a1a; line-height: 1.35;
+        }
+        .recommends__go {
+            flex: none; font-family: var(--font-mono); font-size: 0.75rem;
+            letter-spacing: 0.04em; text-transform: uppercase; color: var(--color-teal);
+        }
+        @media (hover: hover) {
+            .recommends__item a:hover {
+                transform: translateY(-2px); box-shadow: 0 10px 28px rgba(0,0,0,0.06);
+            }
+        }
+        .recommends__item a:focus-visible {
+            outline: 2px solid var(--color-teal); outline-offset: 3px;
+        }
+        @media (max-width: 480px) {
+            .recommends__item a { align-items: flex-start; flex-direction: column; gap: 0.35rem; }
+        }
 
         /* ============================================
            NEWSLETTER
@@ -502,10 +537,10 @@
                 "name": "Holistique UK",
                 "url": "https://holistiqueuk.com"
             },
-            "url": "https://dandelion.events/e/g5lfk",
+            "url": "https://www.eventbrite.co.uk/e/holistic-marketplace-chinese-tea-ceremony-tickets-2005564299809",
             "offers": {
                 "@type": "Offer",
-                "url": "https://dandelion.events/e/g5lfk"
+                "url": "https://www.eventbrite.co.uk/e/holistic-marketplace-chinese-tea-ceremony-tickets-2005564299809"
             }
         },
         {
@@ -535,10 +570,10 @@
                 "name": "Holistique UK",
                 "url": "https://holistiqueuk.com"
             },
-            "url": "https://www.designmynight.com/london/whats-on/sound-bath/into-stillness-a-sound-journey-with-christian-dimarco?t=tickets",
+            "url": "https://www.eventbrite.co.uk/e/christian-dimarco-concert-sound-journey-tickets-2005564305827",
             "offers": {
                 "@type": "Offer",
-                "url": "https://www.designmynight.com/london/whats-on/sound-bath/into-stillness-a-sound-journey-with-christian-dimarco?t=tickets"
+                "url": "https://www.eventbrite.co.uk/e/christian-dimarco-concert-sound-journey-tickets-2005564305827"
             }
         }
     ]
@@ -614,7 +649,7 @@
                             <span class="event-card__tickets">Get Tickets &rarr;</span>
                         </div>
                     </a>
-                    <a href="https://dandelion.events/e/g5lfk" class="event-card reveal" target="_blank" rel="noopener">
+                    <a href="https://www.eventbrite.co.uk/e/holistic-marketplace-chinese-tea-ceremony-tickets-2005564299809" class="event-card reveal" target="_blank" rel="noopener">
                         <img class="event-card__img" src="photos/events/6b0ac9f85a63e7a952458488.jpg" alt="Holistic Marketplace &amp; Chinese Tea Ceremony" loading="lazy">
                         <div class="event-card__body">
                             <p class="event-card__date">May 30, 2027 &middot; 3:00 PM</p>
@@ -624,7 +659,7 @@
                             <span class="event-card__tickets">Get Tickets &rarr;</span>
                         </div>
                     </a>
-                    <a href="https://www.designmynight.com/london/whats-on/sound-bath/into-stillness-a-sound-journey-with-christian-dimarco?t=tickets" class="event-card reveal" target="_blank" rel="noopener">
+                    <a href="https://www.eventbrite.co.uk/e/christian-dimarco-concert-sound-journey-tickets-2005564305827" class="event-card reveal" target="_blank" rel="noopener">
                         <img class="event-card__img" src="photos/events/6b0aca635a63e7a9524585d1.jpg" alt="Into Stillness: Christian Dimarco Concert (Sound Journey)" loading="lazy">
                         <div class="event-card__body">
                             <p class="event-card__date">May 30, 2027 &middot; 4:00 PM</p>
@@ -639,6 +674,16 @@
         <p class="events-listing__alt">
             <a href="https://www.eventbrite.co.uk/o/holistique-events-58804962323" class="btn btn--outline" target="_blank" rel="noopener">Prefer Eventbrite? See all our events there</a>
         </p>
+    </section>
+
+    <!-- FRIENDS' EVENTS. Filled from data/recommends.json. Not schema.org Event data. -->
+    <section class="events-listing events-listing--recommends" id="recommends" hidden>
+        <div class="section-header">
+            <p class="section-label">From friends</p>
+            <h2 class="section-title">Holistique Recommends</h2>
+            <p class="events-listing__intro">Events from friends of Holistique that we love.</p>
+        </div>
+        <ul class="recommends" id="recommends-list"></ul>
     </section>
 
     <!-- PAST EVENTS -->
@@ -834,6 +879,10 @@
         </div>
     </footer>
 
+    <script src="recommends.js"></script>
+    <script>
+    HolistiqueRecommends.mount({ sectionId: 'recommends', listId: 'recommends-list' });
+    </script>
     <script>
     (function() {
         // Mobile menu toggle
