@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-11-25T12:38:59.425Z",
+  "synced_at": "2026-12-08T00:46:01.911Z",
   "items": [
     {
       "key": "nurateethcare.com",
@@ -18,28 +18,28 @@
       "thumbnail": "https://ugc.production.linktr.ee/d6d2338f-79a0-4456-8a5a-8a9d95723808_DV-single-product-shot.webp"
     },
     {
-      "key": "cogcogcog.com",
-      "title": "COG Functional Soda for Focus & Energy",
-      "code": "VONNY10",
-      "url": "https://cogcogcog.com",
-      "description": "",
-      "thumbnail": "https://ugc.production.linktr.ee/3b14b3fc-110f-4cd7-b7fa-4f8fd39d2983_d9c55e2c-7248-4ea2-a26c-b30a6aa5cf57.jpeg"
-    },
-    {
-      "key": "forplay.co.uk",
-      "title": "For Play Libido Chocolates",
-      "code": "VONNY15",
-      "url": "https://forplay.co.uk/123",
-      "description": "",
-      "thumbnail": "https://ugc.production.linktr.ee/41def03f-6e99-481e-9f7f-52231cbee81a_Shopify---Social-Sharing.webp"
-    },
-    {
       "key": "aduna.com",
       "title": "Aduna Superfoods",
       "code": "VONNY20",
       "url": "http://aduna.com/VONNY20",
       "description": "",
       "thumbnail": "https://ugc.production.linktr.ee/691f310c-aa86-461b-9e1a-be1403c04d27_Untitled-design-33.png"
+    },
+    {
+      "key": "maverickpurewater.com",
+      "title": "Maverick Water Filter",
+      "code": "YVONNE15",
+      "url": "https://maverickpurewater.com",
+      "description": "",
+      "thumbnail": "https://ugc.production.linktr.ee/78a90d56-dbb7-441a-9e29-f0885e07f392_IMG-1805.jpeg"
+    },
+    {
+      "key": "cogcogcog.com",
+      "title": "COG Functional Soda for Focus & Energy",
+      "code": "VONNY10",
+      "url": "https://cogcogcog.com",
+      "description": "More-ish sparkling soda with real juice, lion's mane, botanicals and vitamins. Cherry Cola and Fiery Ginger. Free UK shipping over £30.",
+      "thumbnail": "https://ugc.production.linktr.ee/3b14b3fc-110f-4cd7-b7fa-4f8fd39d2983_d9c55e2c-7248-4ea2-a26c-b30a6aa5cf57.jpeg"
     },
     {
       "key": "grechka.co.uk",
@@ -50,12 +50,12 @@
       "thumbnail": "https://ugc.production.linktr.ee/9711b6e0-7cd7-44c9-81eb-4e3da326b532_Screenshot-2026-08-08-at-10.11.20.png"
     },
     {
-      "key": "maverickpurewater.com",
-      "title": "Maverick Water Filter",
-      "code": "YVONNE15",
-      "url": "https://maverickpurewater.com",
+      "key": "forplay.co.uk",
+      "title": "For Play Libido Chocolates",
+      "code": "VONNY15",
+      "url": "https://forplay.co.uk/123",
       "description": "",
-      "thumbnail": "https://ugc.production.linktr.ee/78a90d56-dbb7-441a-9e29-f0885e07f392_IMG-1805.jpeg"
+      "thumbnail": "https://ugc.production.linktr.ee/41def03f-6e99-481e-9f7f-52231cbee81a_Shopify---Social-Sharing.webp"
     },
     {
       "key": "organised.co",
@@ -82,14 +82,6 @@
       "thumbnail": "https://ugc.production.linktr.ee/dcbf9bce-9ed2-42f4-854b-a787a9e36c42_STARTER-KIT-NEW-ITEMS-97f85bac-be21-4c97-8117-b927ec139d55.webp"
     },
     {
-      "key": "gutology.co.uk",
-      "title": "Gutology Toothpaste",
-      "code": "YVONNE",
-      "url": "https://gutology.co.uk?bg_ref=fovidffvej",
-      "description": "",
-      "thumbnail": "https://ugc.production.linktr.ee/665cd484-a862-42bc-9108-f05550586f49_gutology-cover.jpeg"
-    },
-    {
       "key": "downtoground.co",
       "title": "Down To Ground",
       "code": "VONNY10",
@@ -104,22 +96,6 @@
       "url": "http://www.citizensofsoil.com/OLIVEYVONNE10",
       "description": "",
       "thumbnail": "https://ugc.production.linktr.ee/52545f05-734d-4c09-8375-71cfd40e94b8_Screenshot-2026-09-19-at-10.01.08.png"
-    },
-    {
-      "key": "groundingwell.com",
-      "title": "Grounding Mats",
-      "code": "GWVONNYLANG",
-      "url": "https://www.groundingwell.com/GWVONNYLANG",
-      "description": "",
-      "thumbnail": "https://ugc.production.linktr.ee/904a239f-71b6-42d5-9961-c9aaa5a72332_tiny-black-dc7cdbd5-1c3c-4b5a-a7f7-05080ee41b59.png"
-    },
-    {
-      "key": "curoskin.co.uk",
-      "title": "Curo Skin Shower Filter",
-      "code": "VONNYLANG",
-      "url": "https://www.curoskin.co.uk/VONNYLANG",
-      "description": "",
-      "thumbnail": "https://ugc.production.linktr.ee/49f66bf5-139d-4cac-be01-5dfd298c4cd8_Logo.png"
     },
     {
       "key": "amzn.eu",
