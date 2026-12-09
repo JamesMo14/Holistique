@@ -74,14 +74,6 @@
       "thumbnail": "https://ugc.production.linktr.ee/8978b32b-087c-4ff2-bd72-8fdf3adc1262_No-Crash-Package-Design.webp"
     },
     {
-      "key": "dirteaworld.com",
-      "title": "DIRTEA Functional Mushrooms",
-      "code": "VONNYLANG",
-      "url": "https://www.dirteaworld.com",
-      "description": "",
-      "thumbnail": "https://ugc.production.linktr.ee/dcbf9bce-9ed2-42f4-854b-a787a9e36c42_STARTER-KIT-NEW-ITEMS-97f85bac-be21-4c97-8117-b927ec139d55.webp"
-    },
-    {
       "key": "downtoground.co",
       "title": "Down To Ground",
       "code": "VONNY10",
@@ -147,13 +139,6 @@
       "review_href": "post-2.html",
       "url": "https://maverickpurewater.com/?sca_ref=9183324.btFjcu0VJYr"
     },
-    "curoskin.co.uk": {
-      "brand": "Curo Skin",
-      "display_title": "Filtered Shower Head",
-      "description": "Transforms your daily shower into a wellness ritual by filtering out chlorine, heavy metals, and impurities while infusing water with skin-loving minerals. A simple swap that helps protect your skin and hair from the damaging effects of unfiltered tap water.",
-      "image": "https://www.curoskin.co.uk/cdn/shop/files/1_6e6af598-04cb-4a86-8726-bf78ea25229a_grande.png?v=1769539467",
-      "review_href": null
-    },
     "gutology.co.uk": {
       "brand": "Gutology",
       "display_title": "Organic Toothpaste",
@@ -204,13 +189,6 @@
       "display_title": "Grass-Fed Organic Meat",
       "description": "Premium, ethically raised meats free from hormones, antibiotics, and artificial additives. An organic farm in Devon producing slow-grown, award-winning meat in harmony with nature&mdash;with a true field-to-fork approach, delivered nationwide.",
       "image": "https://www.organicbutchery.co.uk/cdn/shop/files/BeefSteakMince.jpg?v=1752053916",
-      "review_href": null
-    },
-    "dirteaworld.com": {
-      "brand": "DIRTEA",
-      "display_title": "Functional Mushroom Powders",
-      "description": "The UK&rsquo;s leading functional mushroom brand, offering pure and potent mushroom-based powders, super blends, and gummies. From Lion&rsquo;s Mane for focus to Reishi for calm and Cordyceps for natural energy&mdash;organic, vegan, and third-party tested with 40%+ beta-glucans per serving.",
-      "image": "https://cdn.shopify.com/s/files/1/0502/4782/7656/files/Pouch_Lineup_With_Chai_Playful.jpg?v=1745493007",
       "review_href": null
     },
     "groundingwell.com": {

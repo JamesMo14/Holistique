@@ -39,6 +39,7 @@ const MIN_ITEMS = 3;
 const GROUP_TITLE_RE = /wellness tools/i;
 
 // Events are handled by sync-events.js; socials and newsletter links are not products.
+// Retired affiliates stay skipped even if Linktree still lists them.
 const SKIP_HOSTS = [
     'eventbrite.co.uk', 'eventbrite.com',
     'substack.com',
@@ -46,6 +47,8 @@ const SKIP_HOSTS = [
     'x.com', 'twitter.com', 'linkedin.com',
     'wa.me', 'whatsapp.com',
     'medium.com',
+    'dirteaworld.com', 'dirtea.com',
+    'curoskin.co.uk',
 ];
 
 // Suffixes that need three labels to reach the registrable domain.
@@ -153,7 +156,7 @@ function replaceSection(html, startMarker, endMarker, newContent) {
 
 /**
  * Registrable domain of a URL, used as the stable enrichment key.
- * "https://www.curoskin.co.uk/VONNYLANG" -> "curoskin.co.uk"
+ * "https://www.nocrash.co.uk/YVONNE10" -> "nocrash.co.uk"
  */
 function domainKey(url) {
     let host;
@@ -173,6 +176,14 @@ function domainKey(url) {
 function isSkippedHost(url) {
     const key = domainKey(url);
     return !key || SKIP_HOSTS.includes(key);
+}
+
+/** Retired affiliates. Drop the product even if the link host changes. */
+function isRetiredAffiliate(url, title) {
+    const blob = `${url || ''} ${title || ''}`.toLowerCase();
+    if (blob.includes('dirtea') || /dirt[\s-]+tea/.test(blob)) return true;
+    if (blob.includes('curoskin') || /curo\s*skin/.test(blob)) return true;
+    return false;
 }
 
 /**
@@ -237,7 +248,7 @@ function selectProductLinks(links) {
     }
 
     return candidates
-        .filter(l => l.url && !isSkippedHost(l.url))
+        .filter(l => l.url && !isSkippedHost(l.url) && !isRetiredAffiliate(l.url, l.title))
         .sort((a, b) => (a.position || 0) - (b.position || 0));
 }
 
