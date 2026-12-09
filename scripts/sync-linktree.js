@@ -48,6 +48,7 @@ const SKIP_HOSTS = [
     'wa.me', 'whatsapp.com',
     'medium.com',
     'dirteaworld.com', 'dirtea.com',
+    'curoskin.co.uk',
 ];
 
 // Suffixes that need three labels to reach the registrable domain.
@@ -155,7 +156,7 @@ function replaceSection(html, startMarker, endMarker, newContent) {
 
 /**
  * Registrable domain of a URL, used as the stable enrichment key.
- * "https://www.curoskin.co.uk/VONNYLANG" -> "curoskin.co.uk"
+ * "https://www.nocrash.co.uk/YVONNE10" -> "nocrash.co.uk"
  */
 function domainKey(url) {
     let host;
@@ -177,10 +178,12 @@ function isSkippedHost(url) {
     return !key || SKIP_HOSTS.includes(key);
 }
 
-/** Yvonne is no longer a Dirtea affiliate. Drop the product even if the link host changes. */
+/** Retired affiliates. Drop the product even if the link host changes. */
 function isRetiredAffiliate(url, title) {
     const blob = `${url || ''} ${title || ''}`.toLowerCase();
-    return blob.includes('dirtea') || /dirt[\s-]+tea/.test(blob);
+    if (blob.includes('dirtea') || /dirt[\s-]+tea/.test(blob)) return true;
+    if (blob.includes('curoskin') || /curo\s*skin/.test(blob)) return true;
+    return false;
 }
 
 /**
