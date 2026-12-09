@@ -39,6 +39,7 @@ const MIN_ITEMS = 3;
 const GROUP_TITLE_RE = /wellness tools/i;
 
 // Events are handled by sync-events.js; socials and newsletter links are not products.
+// Retired affiliates stay skipped even if Linktree still lists them.
 const SKIP_HOSTS = [
     'eventbrite.co.uk', 'eventbrite.com',
     'substack.com',
@@ -46,6 +47,7 @@ const SKIP_HOSTS = [
     'x.com', 'twitter.com', 'linkedin.com',
     'wa.me', 'whatsapp.com',
     'medium.com',
+    'dirteaworld.com', 'dirtea.com',
 ];
 
 // Suffixes that need three labels to reach the registrable domain.
@@ -175,6 +177,12 @@ function isSkippedHost(url) {
     return !key || SKIP_HOSTS.includes(key);
 }
 
+/** Yvonne is no longer a Dirtea affiliate. Drop the product even if the link host changes. */
+function isRetiredAffiliate(url, title) {
+    const blob = `${url || ''} ${title || ''}`.toLowerCase();
+    return blob.includes('dirtea') || /dirt[\s-]+tea/.test(blob);
+}
+
 /**
  * "Organised: Grass Fed Beef Protein Powder: VONNY10"
  *   -> { title: "Organised: Grass Fed Beef Protein Powder", code: "VONNY10" }
@@ -237,7 +245,7 @@ function selectProductLinks(links) {
     }
 
     return candidates
-        .filter(l => l.url && !isSkippedHost(l.url))
+        .filter(l => l.url && !isSkippedHost(l.url) && !isRetiredAffiliate(l.url, l.title))
         .sort((a, b) => (a.position || 0) - (b.position || 0));
 }
 
