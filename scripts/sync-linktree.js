@@ -49,7 +49,12 @@ const SKIP_HOSTS = [
     'medium.com',
     'dirteaworld.com', 'dirtea.com',
     'curoskin.co.uk',
+    'nocrash.co.uk',
+    'shikawellbeing.com', 'shikawellbeing.co.uk',
 ];
+
+// Keep these shop links on https when the source URL is http.
+const HTTPS_HOSTS = ['aduna.com', 'citizensofsoil.com'];
 
 // Suffixes that need three labels to reach the registrable domain.
 const TWO_PART_SUFFIXES = ['co.uk', 'org.uk', 'ac.uk', 'me.uk', 'com.au', 'co.nz', 'co.za', 'com.br', 'co.jp'];
@@ -178,11 +183,20 @@ function isSkippedHost(url) {
     return !key || SKIP_HOSTS.includes(key);
 }
 
+/** Keep Aduna and Citizens of Soil on https when Linktree publishes http. */
+function preferHttps(url) {
+    if (!url || !HTTPS_HOSTS.includes(domainKey(url))) return url;
+    if (url.slice(0, 7).toLowerCase() === 'http://') return 'https://' + url.slice(7);
+    return url;
+}
+
 /** Retired affiliates. Drop the product even if the link host changes. */
 function isRetiredAffiliate(url, title) {
     const blob = `${url || ''} ${title || ''}`.toLowerCase();
     if (blob.includes('dirtea') || /dirt[\s-]+tea/.test(blob)) return true;
     if (blob.includes('curoskin') || /curo\s*skin/.test(blob)) return true;
+    if (blob.includes('nocrash') || /no[\s-]+crash/.test(blob)) return true;
+    if (blob.includes('shika')) return true;
     return false;
 }
 
@@ -259,7 +273,7 @@ function toItem(link) {
         key: domainKey(link.url),
         title: parsed.title,
         code: parsed.code,
-        url: link.url,
+        url: preferHttps(link.url),
         description: truncateText(meta.ogDescription || meta.description || '', 280),
         thumbnail: link.thumbnail || meta.image || '',
     };
@@ -537,7 +551,7 @@ function resolveCard(item, enrichment, autoEnrichment) {
     const pickText = (hand, auto, linktree) => decodeEntities(hand) || auto || linktree || '';
 
     return {
-        href: e.url || item.url,
+        href: preferHttps(e.url || item.url),
         image: e.image || a.image || item.thumbnail || '',
         brandHtml: pickHtml(e.brand, a.brand, ''),
         titleHtml: pickHtml(e.display_title, a.display_title, item.title),

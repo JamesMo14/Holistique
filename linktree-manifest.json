@@ -21,7 +21,7 @@
       "key": "aduna.com",
       "title": "Aduna Superfoods",
       "code": "VONNY20",
-      "url": "http://aduna.com/VONNY20",
+      "url": "https://aduna.com/VONNY20",
       "description": "",
       "thumbnail": "https://ugc.production.linktr.ee/691f310c-aa86-461b-9e1a-be1403c04d27_Untitled-design-33.png"
     },
@@ -66,14 +66,6 @@
       "thumbnail": "https://ugc.production.linktr.ee/8e04d8ba-fa85-468a-a7ca-7f900b313e95_145A8930-1-bd11390d-1495-42a1-aeb4-7cfcd7e6a5e3.jpeg"
     },
     {
-      "key": "nocrash.co.uk",
-      "title": "No Crash Mushroom Drink",
-      "code": "YVONNE10",
-      "url": "https://www.nocrash.co.uk",
-      "description": "",
-      "thumbnail": "https://ugc.production.linktr.ee/8978b32b-087c-4ff2-bd72-8fdf3adc1262_No-Crash-Package-Design.webp"
-    },
-    {
       "key": "downtoground.co",
       "title": "Down To Ground",
       "code": "VONNY10",
@@ -85,7 +77,7 @@
       "key": "citizensofsoil.com",
       "title": "Olive oil",
       "code": "OLIVEYVONNE10",
-      "url": "http://www.citizensofsoil.com/OLIVEYVONNE10",
+      "url": "https://www.citizensofsoil.com/OLIVEYVONNE10",
       "description": "",
       "thumbnail": "https://ugc.production.linktr.ee/52545f05-734d-4c09-8375-71cfd40e94b8_Screenshot-2026-09-19-at-10.01.08.png"
     },
@@ -120,14 +112,6 @@
       "url": "http://soov.uk/YVONNE15",
       "description": "",
       "thumbnail": "https://ugc.production.linktr.ee/4aaad556-3434-4cc4-bfea-4c9df6b7001d_SoovBlue-SquarePNG-ef31251b-4d2f-46e2-b427-6bed4b654a53.webp"
-    },
-    {
-      "key": "shikawellbeing.com",
-      "title": "Shika Wellbeing – 15% off with code VONNY15",
-      "code": null,
-      "url": "https://shikawellbeing.com/?sca_ref=12700171.eKbBF69lLe",
-      "description": "",
-      "thumbnail": "https://ugc.production.linktr.ee/8bf99c2f-1dca-4ef9-bd08-2566da40ffe6_Shika-Wellbeing-Acupressure-mat-and-pillow-420cc42e-db69-4133-acfe-99be3d4d2862.png"
     }
   ],
   "enrichment": {
@@ -233,20 +217,10 @@
       "description": "A daily longevity and inflammation supplement routine designed to support recovery, lower inflammation, energy, and healthier ageing from the inside out.",
       "image": "http://my-aevum.com/cdn/shop/files/DV_single_product_shot.webp?v=1777630147"
     },
-    "nocrash.co.uk": {
-      "brand": "No Crash",
-      "description": "Functional & foundational support for modern performance. Functional mushrooms, adaptogens & vitamins — backed by science, results you feel. Vegan. Sugar free. Third-party tested.",
-      "image": "http://www.nocrash.co.uk/cdn/shop/files/7_91c82614-1830-4ccb-9ef1-ea307f9a397a.png?v=1779807109"
-    },
     "premiumgrounding.au": {
       "brand": "Premium Grounding",
       "description": "Premium Grounding — 316L stainless steel grounding sheets engineered to last. 1,000+ verified reviews. 120-night trial. 3-year warranty. Ships internationally.",
       "image": "https://premiumgrounding.com/cdn/shop/files/PG_Logo_IA___RGB_Icon_CoreBlue_bd760f1a-cf47-4347-a2fb-6ddaa2e0d976.png?v=1765859579&width=1200"
-    },
-    "shikawellbeing.com": {
-      "brand": "Shika Wellbeing UK",
-      "description": "Shop acupressure mats & aromatherapy wellness products at Shika Wellbeing UK. 10% off your first purchase & FREE SHIPPING OVER £30! Order now!",
-      "image": "http://shikawellbeing.co.uk/cdn/shop/files/Shika-Wellbeing_Acupressure_mat_and_pillow_420cc42e-db69-4133-acfe-99be3d4d2862.png?v=1727459851"
     },
     "soov.uk": {
       "brand": "soov.uk",
