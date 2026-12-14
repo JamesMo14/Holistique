@@ -1,20 +1,36 @@
 {
-  "lastSync": "2026-12-06T18:05:11.043Z",
+  "lastSync": "2026-12-14T06:13:46.914Z",
   "organizationId": null,
   "upcoming": [
     {
-      "id": "2005573661811",
+      "id": "6b1f7bfb59703656acc95169",
       "name": "Return to Nature: A Weekend Sound Retreat with Christian Dimarco",
-      "description": "2 nights, 3 days of sound, breath and nature with Christian Dimarco. Less than an hour from London.",
+      "description": "📅 Fri 28 May to Sun 30 May 2027 🕑 Arrive from 2pm Friday, depart by 12 noon Sunday 📍 Amersham, Buckinghamshire (HP7), less than an hour from...",
       "url": "https://www.eventbrite.co.uk/e/return-to-nature-a-weekend-sound-retreat-with-christian-dimarco-tickets-2005573661811",
       "startLocal": "2027-05-28T14:00:00",
       "endLocal": "2027-05-30T12:00:00",
-      "venueName": "Butterfly Meadow",
-      "city": "Amersham",
-      "imageUrl": "photos/events/2005573661811.jpg",
-      "image_src": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198832369%2F216441982947%2F1%2Foriginal.20261128-172131?auto=format%2Ccompress&q=75&sharp=10&s=9190dc85279c5191f95170c3bdadae2c",
+      "venueName": "Amersham",
+      "city": "Buckinghamshire (HP7)",
+      "imageUrl": "photos/events/6b1f7bfb59703656acc95169.jpg",
+      "image_src": "https://r2.dandelion.events/2026/12/14/05/17/49/0b5db02a-5ca2-4a8a-bba6-970a28860bbd/f94f5ed0-693b-4071-ad8d-76696e08b9cd.jpeg",
       "status": "live",
-      "source": "eventbrite"
+      "source": "both",
+      "eventbriteUrl": "https://www.eventbrite.co.uk/e/return-to-nature-a-weekend-sound-retreat-with-christian-dimarco-tickets-2005573661811"
+    },
+    {
+      "id": "6b1f79dc59703656acc94ce3",
+      "name": "Chinese Tea Ceremony at Butterfly Meadow, Amersham",
+      "description": "Saturday 29 May 2027 Six small sittings to choose from: 10:30am, 12pm, 1:30pm, 3pm, 4:30pm and 6pm. Each one lasts 60 to 90 minutes. Amersham,...",
+      "url": "https://www.eventbrite.co.uk/e/chinese-tea-ceremony-at-butterfly-meadow-tickets-2006679564596",
+      "startLocal": "2027-05-29T10:30:00",
+      "endLocal": "2027-05-29T19:30:00",
+      "venueName": "Amersham",
+      "city": "Buckinghamshire",
+      "imageUrl": "photos/events/6b1f79dc59703656acc94ce3.jpg",
+      "image_src": "https://r2.dandelion.events/2026/12/14/05/30/20/5bcee758-f93e-4547-abaf-f7c54071b930/13a79066-5552-4360-930e-2f56a99b7531.jpeg",
+      "status": "live",
+      "source": "both",
+      "eventbriteUrl": "https://www.eventbrite.co.uk/e/chinese-tea-ceremony-at-butterfly-meadow-tickets-2006679564596"
     },
     {
       "id": "6b0ac9f85a63e7a952458488",
